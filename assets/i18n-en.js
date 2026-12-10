@@ -118,6 +118,7 @@ window.GAMERSITO_EN = {
   "privacy.l2": "<b>Live monitor:</b> off by default. If you turn it on, it only works inside your home network and with a key.",
   "privacy.l3": "<b>Claude (optional):</b> only if you install it and press “Analyze” or “Optimize”. It uses your own account and sends that game's data.",
   "privacy.l5": "<b>Feedback:</b> only if you write some and tap Send. The text, version and language are stored; no IP, account or email.",
+  "privacy.l6": "<b>Updates:</b> now and then it asks GitHub whether there is a newer version, without sending any of your data. If there is, it tells you and you decide.",
   "privacy.l4": "<b>This page:</b> no cookies, analytics or external fonts.",
 
   "download.eyebrow": "Download",
