@@ -3,26 +3,6 @@
 window.GAMERSITO_ROADMAP = {
   "ideas": [
     {
-      "es": "Revisar el registro propio de cada juego al cerrarlo",
-      "en": "Check each game's own log when it closes"
-    },
-    {
-      "es": "Aviso de poca memoria más afinado",
-      "en": "A better-tuned low-memory warning"
-    },
-    {
-      "es": "Veredicto más preciso cuando el juego tiene un límite de FPS",
-      "en": "A more accurate verdict when a game has an FPS cap"
-    },
-    {
-      "es": "Recuperar las partidas cortadas por un apagado",
-      "en": "Recover sessions cut short by a shutdown"
-    },
-    {
-      "es": "Medir los FPS en partidas de más de 45 minutos",
-      "en": "Measure FPS in sessions longer than 45 minutes"
-    },
-    {
       "es": "App de iPhone para ver el monitor en vivo",
       "en": "iPhone app for the live monitor"
     },
@@ -66,12 +46,28 @@ window.GAMERSITO_ROADMAP = {
       "en": "Check for updates by hand and choose whether it checks on its own"
     },
     {
-      "es": "Botones de Claude fáciles de distinguir",
-      "en": "Claude buttons that are easy to tell apart"
+      "es": "Revisar el registro propio de cada juego al cerrarlo",
+      "en": "Check each game's own log when it closes"
     },
     {
-      "es": "Ver solo íconos o íconos y texto, con un botón",
-      "en": "Show icons only or icons and text, with one button"
+      "es": "Aviso de poca memoria más afinado",
+      "en": "A better-tuned low-memory warning"
+    },
+    {
+      "es": "Veredicto más preciso cuando el juego tiene un límite de FPS",
+      "en": "A more accurate verdict when a game has an FPS cap"
+    },
+    {
+      "es": "Recuperar las partidas cortadas por un apagado",
+      "en": "Recover sessions cut short by a shutdown"
+    },
+    {
+      "es": "Medir los FPS en partidas de más de 45 minutos",
+      "en": "Measure FPS in sessions longer than 45 minutes"
+    },
+    {
+      "es": "Botones de Claude fáciles de distinguir",
+      "en": "Claude buttons that are easy to tell apart"
     }
   ]
 };

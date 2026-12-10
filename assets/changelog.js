@@ -2,6 +2,40 @@
 // (the release script refuses to publish a version without one).
 window.GAMERSITO_CHANGELOG = [
   {
+    version: "0.51.0",
+    date: "2026-12-10",
+    es: [
+      "Si la compu se apaga con el juego abierto, la partida ya no se pierde: Gamersito la recupera al volver a arrancar.",
+      "Los FPS ahora cubren partidas largas enteras, no solo los primeros 45 minutos.",
+      "Con un tope de FPS ya no dice que el límite es el procesador: dice \"Tope de FPS\".",
+      "El aviso de poca memoria salta solo cuando de verdad falta, y avisa si Windows está usando el disco como memoria.",
+      "Cada juego puede correr su propio análisis al cerrar.",
+    ],
+    en: [
+      "If the PC shuts down with the game open, the session is no longer lost: Gamersito recovers it on the next start.",
+      "FPS now cover long sessions in full, not just the first 45 minutes.",
+      "With an FPS cap it no longer blames the processor: it says \"FPS cap\".",
+      "The low-memory warning only shows up when memory really runs short, and says when Windows is using the disk as memory.",
+      "Each game can run its own analysis when it closes.",
+    ],
+  },
+  {
+    version: "0.50.0",
+    date: "2026-12-10",
+    es: [
+      "Nuevo \"Mi PC\" en Equipo: placa madre, BIOS, procesador, cada módulo de RAM, placas de video con su VRAM y driver, discos, pantallas, batería y drivers, con un botón para copiarlo todo.",
+      "Claude conoce tu hardware cuando analiza u optimiza un juego.",
+      "Kit de prensa: la guía de marca con el logo para descargar, en gamersito.ecstudio.cc/brand.",
+      "Roadmap en la web: qué ideas hay, qué está en camino y qué ya está hecho.",
+    ],
+    en: [
+      "New \"My PC\" in Device: motherboard, BIOS, processor, each RAM module, graphics cards with their VRAM and driver, drives, screens, battery and drivers, with a button to copy it all.",
+      "Claude knows your hardware when it analyzes or optimizes a game.",
+      "Press kit: the brand guide with the logo to download, at gamersito.ecstudio.cc/brand.",
+      "Roadmap on the website: which ideas there are, what is on the way and what is done.",
+    ],
+  },
+  {
     version: "0.49.0",
     date: "2026-12-10",
     es: [
