@@ -5,10 +5,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Guía de marca — Gamersito</title>
-<meta name="description" content="Colores, degradé, tipografía, radios, sombras y botones de Gamersito.">
+<meta name="description" content="Logo, colores, degradé, tipografía, íconos, imágenes, radios, sombras y botones de Gamersito.">
 <meta name="theme-color" content="#0b0e14">
 <meta name="color-scheme" content="dark">
-<link rel="icon" type="image/png" href="../assets/gamersito.png">
+<link rel="icon" type="image/png" href="logo/gamersito-256.png">
 <style>
 html[data-lang="es"] [lang="en"],html[data-lang="en"] [lang="es"]{display:none}
 :root{--bg:#0b0e14;--card:#1a202b;--line:#232a36;--edge:rgba(255, 255, 255, 0.11);--text:#e8ecf2;--muted:#9aa4b2;--accent:#3ddc97;--on-accent:#06140d;--focus:#3ddc97;--brand:linear-gradient(120deg, #6af5b0 0%, #3ddc97 50%, #2fa7e0 100%);--control:#1a202b;}
@@ -32,12 +32,21 @@ h1{margin:0;font-size:32px;line-height:1.15}h2{font-size:20px;margin:40px 0 12px
 .focused{outline:3px solid var(--focus);outline-offset:0}
 .chip{display:inline-block;background:#252a35;border-radius:6px;padding:3px 9px;font-size:12px}
 ul{padding-left:20px}li{margin:4px 0}a{color:var(--accent)}footer{margin-top:48px;font-size:13px}
+p,li{max-width:68ch}h3{font-size:16px;margin:24px 0 10px}code{font-family:Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace;font-size:.9em}
+.grid.two{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.type-row{display:grid;grid-template-columns:minmax(120px,1fr) 2fr;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}.type-row:last-child{border-bottom:0}
+.clear{display:inline-block;outline:1.5px dashed var(--accent);outline-offset:-1px;margin-bottom:10px;line-height:0}
+.bg{display:inline-flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:10px}
+.dont .sample{display:flex;align-items:center;justify-content:center;height:112px;margin-bottom:8px}.no{color:#ef5d5d;font-weight:800}
+.icons{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.icons figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px;background:var(--card);border:1px solid var(--edge);border-radius:10px}
+.icons figcaption{font-size:12px;color:var(--muted)}.downloads{list-style:none;padding:0}.downloads a{font-family:Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace;font-size:13px}
 </style>
 </head>
 <body>
 <main>
 <header>
-<img src="../assets/gamersito.png" alt="Gamersito" width="64" height="64">
+<img src="logo/gamersito-256.png" alt="Gamersito" width="64" height="64">
 <div><div class="name">GAMERSITO</div><h1><span lang="es">Guía de marca</span><span lang="en">Brand guide</span></h1></div>
 <div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
 </header>
@@ -100,16 +109,28 @@ ul{padding-left:20px}li{margin:4px 0}a{color:var(--accent)}footer{margin-top:48p
 <div class="card"><div class="swatch" style="height:90px;background:linear-gradient(120deg, #6af5b0 0%, #3ddc97 50%, #2fa7e0 100%)"></div>
 <p><span lang="es">Botón principal, el nombre de la app, el logo, el progreso y la línea principal de los gráficos. En nada más.</span><span lang="en">Primary button, the app name, the logo, progress and the main chart line. Nowhere else.</span></p></div>
 <h2><span lang="es">Tipograf&#237;a</span><span lang="en">Typography</span></h2>
-<p class="token">UI: &quot;Segoe UI Variable Text&quot;, &quot;Segoe UI&quot;, system-ui, -apple-system, &quot;SF Pro Text&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif<br>Mono: Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace</p>
-<div class="card">
-<div style="font-size:44px;font-weight:800;margin:6px 0">display · 44 px · 800</div>
-<div style="font-size:26px;font-weight:700;margin:6px 0">title · 26 px · 700</div>
-<div style="font-size:18px;font-weight:700;margin:6px 0">heading · 18 px · 700</div>
-<div style="font-size:15px;font-weight:400;margin:6px 0">body · 15 px · 400</div>
-<div style="font-size:13px;font-weight:400;margin:6px 0">caption · 13 px · 400</div>
-<div style="font-size:11px;font-weight:600;margin:6px 0">small · 11 px · 600</div>
-<div style="font-size:12px;font-weight:800;margin:6px 0">label · 12 px · 800</div>
+<div class="grid two">
+<div class="card"><div class="label">UI</div><div style="font-size:22px;margin:6px 0">Aa Bb 0123 — Jugá en el sillón</div><div class="token">&quot;Segoe UI Variable Text&quot;, &quot;Segoe UI&quot;, system-ui, -apple-system, &quot;SF Pro Text&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif</div>
+<p class="muted"><span lang="es">La del sistema: Segoe UI Variable en Windows, San Francisco en Mac, Roboto en Android. No se descargan fuentes: cero terceros y nada que esperar.</span><span lang="en">The system font: Segoe UI Variable on Windows, San Francisco on Mac, Roboto on Android. No web fonts are downloaded: no third parties and nothing to wait for.</span></p></div>
+<div class="card"><div class="label">Mono</div><div style="font-family:Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace;font-size:20px;margin:6px 0">60 FPS · 12.4 ms · 87 °C</div><div class="token">Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace</div>
+<p class="muted"><span lang="es">Solo para valores técnicos: rutas, claves de configuración, código.</span><span lang="en">Only for technical values: paths, settings keys, code.</span></p></div>
 </div>
+<div class="card" style="margin-top:12px">
+<div class="type-row"><div style="font-size:44px;font-weight:800;line-height:1.2">display</div><div><span class="token">44 px · 800</span><br><span class="muted"><span lang="es">Solo la portada de la web</span><span lang="en">The landing hero only</span></span></div></div>
+<div class="type-row"><div style="font-size:26px;font-weight:700;line-height:1.2">title</div><div><span class="token">26 px · 700</span><br><span class="muted"><span lang="es">T&#237;tulo de p&#225;gina o del juego</span><span lang="en">Page or game title</span></span></div></div>
+<div class="type-row"><div style="font-size:18px;font-weight:700;line-height:1.2">heading</div><div><span class="token">18 px · 700</span><br><span class="muted"><span lang="es">T&#237;tulo de secci&#243;n o de tarjeta</span><span lang="en">Section or card heading</span></span></div></div>
+<div class="type-row"><div style="font-size:15px;font-weight:400;line-height:1.2">body</div><div><span class="token">15 px · 400</span><br><span class="muted"><span lang="es">Texto normal, botones</span><span lang="en">Body text, buttons</span></span></div></div>
+<div class="type-row"><div style="font-size:13px;font-weight:400;line-height:1.2">caption</div><div><span class="token">13 px · 400</span><br><span class="muted"><span lang="es">Ayudas y descripciones</span><span lang="en">Hints and descriptions</span></span></div></div>
+<div class="type-row"><div style="font-size:11px;font-weight:600;line-height:1.2">small</div><div><span class="token">11 px · 600</span><br><span class="muted"><span lang="es">Datos secundarios, unidades</span><span lang="en">Secondary data, units</span></span></div></div>
+<div class="type-row"><div style="font-size:12px;font-weight:800;line-height:1.2">label</div><div><span class="token">12 px · 800</span><br><span class="muted"><span lang="es">Etiquetas en may&#250;sculas espaciadas</span><span lang="en">Letter-spaced capital labels</span></span></div></div>
+</div>
+<ul>
+<li><span lang="es">N&#250;meros que cambian (FPS, temperaturas, watts, porcentajes) con cifras tabulares (font-variant-numeric: tabular-nums), as&#237; no bailan al actualizarse.</span><span lang="en">Numbers that change (FPS, temperatures, watts, percentages) use tabular figures (font-variant-numeric: tabular-nums), so they don&#39;t jump as they update.</span></li>
+<li><span lang="es">P&#225;rrafos de 45 a 75 caracteres por l&#237;nea (max-width: 68ch). Interlineado 1,5 en el texto, 1,15 a 1,2 en los t&#237;tulos.</span><span lang="en">Paragraphs of 45 to 75 characters per line (max-width: 68ch). Line height 1.5 for text, 1.15 to 1.2 for headings.</span></li>
+<li><span lang="es">M&#225;ximo dos pesos por pantalla adem&#225;s del label. Nada de cursiva para destacar: se destaca con peso o color.</span><span lang="en">At most two weights per screen besides the label. No italics for emphasis: emphasise with weight or colour.</span></li>
+<li><span lang="es">May&#250;sculas solo en label y en el nombre de la marca, siempre con espaciado.</span><span lang="en">Capitals only for labels and the brand name, always letter-spaced.</span></li>
+<li><span lang="es">En la tele y desde el sill&#243;n el cuerpo nunca baja de 15 px; small (11) solo para datos secundarios.</span><span lang="en">On a TV and from the sofa body text never goes below 15 px; small (11) only for secondary data.</span></li>
+</ul>
 <h2><span lang="es">Radios</span><span lang="en">Radii</span></h2>
 <div class="row">
 <div style="text-align:center"><div style="width:84px;height:84px;background:var(--card);border:1.5px solid var(--accent);border-radius:6px"></div><div class="token">chip 6</div></div>
@@ -149,15 +170,72 @@ ul{padding-left:20px}li{margin:4px 0}a{color:var(--accent)}footer{margin-top:48p
 <li><span lang="es">Los &#237;conos dentro de los botones van en verde. Nada de pastillas grises planas.</span><span lang="en">Icons inside buttons are green. No flat grey pills.</span></li>
 </ul>
 <h2><span lang="es">Logo</span><span lang="en">Logo</span></h2>
-<div class="row">
-<img src="../assets/gamersito.png" alt="" width="96" height="96" style="border-radius:24px">
-<img src="../assets/gamersito.png" alt="" width="48" height="48" style="border-radius:12px">
-<img src="../assets/gamersito.png" alt="" width="32" height="32" style="border-radius:8px">
+<p class="muted"><span lang="es">El gato es el logo. Viene con sus esquinas redondeadas (un cuarto del tamaño) y el fondo claro ya puestos: se usa tal cual.</span><span lang="en">The cat is the logo. It comes with its rounded corners (a quarter of its size) and its light backdrop built in: use it as is.</span></p>
+<div class="grid">
+<div class="card"><div class="clear" style="padding:24px"><img src="logo/gamersito-256.png" alt="" width="96" height="96"></div><div class="label"><span lang="es">Aire alrededor</span><span lang="en">Clear space</span></div><div class="muted"><span lang="es">Como mínimo un cuarto del tamaño del logo de cada lado. Nada (texto, bordes, otros logos) entra ahí.</span><span lang="en">At least a quarter of the logo's size on every side. Nothing (text, edges, other logos) goes in there.</span></div></div>
+<div class="card"><div class="row" style="min-height:144px"><img src="logo/gamersito-32.png" alt="" width="24" height="24"><img src="logo/gamersito-32.png" alt="" width="32" height="32"><img src="logo/gamersito-64.png" alt="" width="48" height="48"></div><div class="label"><span lang="es">Tamaño mínimo: 24 px</span><span lang="en">Minimum size: 24 px</span></div><div class="muted"><span lang="es">Más chico se pierde la cara. Usá el archivo más cercano al tamaño final, nunca uno agrandado.</span><span lang="en">Any smaller and the face is lost. Use the file closest to the final size, never an enlarged one.</span></div></div>
+<div class="card"><div class="row" style="min-height:144px"><div class="bg" style="background:var(--bg)"><img src="logo/gamersito-64.png" alt="" width="56" height="56"></div><div class="bg" style="background:#f4f5f7;border:1px solid #dde1e7"><img src="logo/gamersito-64.png" alt="" width="56" height="56" style="border-radius:14px;box-shadow:0 0 0 1px #dde1e7"></div></div><div class="label"><span lang="es">Fondos</span><span lang="en">Backgrounds</span></div><div class="muted"><span lang="es">Fondo oscuro, el de siempre. Sobre fondo claro, con un borde fino del color de las líneas para que no se pierda.</span><span lang="en">Dark background, the usual one. On a light background, with a thin edge in the line colour so it doesn't fade out.</span></div></div>
+</div>
+<h3><span lang="es">El nombre</span><span lang="en">The wordmark</span></h3>
+<div class="card"><img src="logo/gamersito-wordmark.svg" alt="GAMERSITO" style="width:min(100%,420px);height:auto">
+<p class="muted"><span lang="es">GAMERSITO en mayúsculas, espaciado ancho y peso 800, con el degradé de marca. Va al lado del gato o debajo, nunca encima. En una oración se escribe normal: Gamersito.</span><span lang="en">GAMERSITO in capitals, wide spacing and weight 800, with the brand gradient. It sits beside or below the cat, never over it. In a sentence it is written normally: Gamersito.</span></p></div>
+<h3><span lang="es">Así no</span><span lang="en">Don't</span></h3>
+<div class="grid">
+<div class="card dont"><div class="sample"><img src="logo/gamersito-256.png" alt="" style="width:96px;height:56px"></div><div class="label"><span class="no">✕</span> <span lang="es">Deformarlo</span><span lang="en">Stretch it</span></div></div>
+<div class="card dont"><div class="sample"><img src="logo/gamersito-256.png" alt="" width="72" height="72" style="filter:hue-rotate(150deg) saturate(4)"></div><div class="label"><span class="no">✕</span> <span lang="es">Cambiarle los colores</span><span lang="en">Recolour it</span></div></div>
+<div class="card dont"><div class="sample"><img src="logo/gamersito-256.png" alt="" width="72" height="72" style="transform:rotate(-14deg);filter:drop-shadow(0 0 10px #3ddc97) drop-shadow(0 0 18px #a78bfa)"></div><div class="label"><span class="no">✕</span> <span lang="es">Girarlo o ponerle efectos</span><span lang="en">Rotate it or add effects</span></div></div>
+<div class="card dont"><div class="sample"><div class="bg" style="background:repeating-linear-gradient(45deg,#e8ecf2 0 8px,#2fa7e0 8px 16px)"><img src="logo/gamersito-256.png" alt="" width="56" height="56"></div></div><div class="label"><span class="no">✕</span> <span lang="es">Ponerlo sobre un fondo cargado</span><span lang="en">Put it on a busy background</span></div></div>
+</div>
+<h3><span lang="es">Descargas</span><span lang="en">Downloads</span></h3>
+<ul class="downloads">
+<li><a href="logo/gamersito-256.png" download>gamersito-256.png</a> <span class="muted">— <span lang="es">PNG 256 px (original)</span><span lang="en">PNG 256 px (master)</span></span></li>
+<li><a href="logo/gamersito-128.png" download>gamersito-128.png</a> <span class="muted">— <span lang="es">PNG 128 px</span><span lang="en">PNG 128 px</span></span></li>
+<li><a href="logo/gamersito-64.png" download>gamersito-64.png</a> <span class="muted">— <span lang="es">PNG 64 px</span><span lang="en">PNG 64 px</span></span></li>
+<li><a href="logo/gamersito-32.png" download>gamersito-32.png</a> <span class="muted">— <span lang="es">PNG 32 px</span><span lang="en">PNG 32 px</span></span></li>
+<li><a href="logo/gamersito.ico" download>gamersito.ico</a> <span class="muted">— <span lang="es">ICO de Windows (varios tama&#241;os)</span><span lang="en">Windows ICO (several sizes)</span></span></li>
+<li><a href="logo/gamersito-wordmark.svg" download>gamersito-wordmark.svg</a> <span class="muted">— <span lang="es">Nombre (SVG)</span><span lang="en">Wordmark (SVG)</span></span></li>
+</ul>
+<h2><span lang="es">&#205;conos</span><span lang="en">Icons</span></h2>
+<p class="muted"><span lang="es">Íconos de línea sobre una grilla de 24 × 24 px, trazo de 2 px con puntas y uniones redondeadas, sin relleno. En los botones van en verde. Esta galería se dibuja con la misma geometría que usa la app (<code>UiIcons</code>), así que no puede quedar distinta.</span><span lang="en">Line icons on a 24 × 24 px grid, 2 px stroke with round caps and joins, no fill. Inside buttons they are green. This gallery is drawn from the same geometry the app uses (<code>UiIcons</code>), so it cannot drift.</span></p>
+<div class="icons">
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM15.3 15.3 20 20" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Search</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M12 5v14M5 12h14" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Add</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M12 3l2.2 5.3L20 9l-4.4 3.8L17 18.5 12 15.6 7 18.5l1.4-5.7L4 9l5.8-.7z" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>News</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5zM8 9h8M8 12h5" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Chat</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M12 3v11m0 0-4-4m4 4 4-4M5 17v2h14v-2" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Update</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Reload</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Play</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5H9l2 2h8.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Folder</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 20 14 10M16 3v4M14 5h4M19.5 9v3M18 10.5h3M10 3.5v2M9 4.5h2" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Optimize</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 7h10M18 7h2M4 12h4M12 12h8M4 17h12M20 17h0M16 5v4M10 10v4M18 15v4" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Settings</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v6h14v-6" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Export</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 13v6h14v-6" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Import</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v6M12 7.5v.5" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Info</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v5h5" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>ResetView</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 7h9M4 12h16M4 17h12" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Labels</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>FullScreen</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Rename</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h0M4 12h0M4 18h0" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Details</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M8 13h8M8 16h5" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Properties</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Forget</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M3 12h4l2-6 4 12 2-6h6" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Live</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M3 5h18v11H3zM9 20h6M12 16v4" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Device</figcaption></figure>
+<figure><svg viewBox="0 0 24 24" width="32" height="32" aria-hidden="true"><path d="M8 2.5h8a1.5 1.5 0 0 1 1.5 1.5v16a1.5 1.5 0 0 1-1.5 1.5H8A1.5 1.5 0 0 1 6.5 20V4A1.5 1.5 0 0 1 8 2.5zM11 18h2" fill="none" stroke="#3ddc97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><figcaption>Phone</figcaption></figure>
 </div>
 <ul>
-<li><span lang="es">El gato es el logo: sin deformarlo, recolorearlo ni ponerle efectos.</span><span lang="en">The cat is the logo: never stretch, recolour or add effects to it.</span></li>
-<li><span lang="es">Siempre con las esquinas redondeadas y sobre fondo oscuro, con aire alrededor.</span><span lang="en">Always with rounded corners, on a dark background, with room around it.</span></li>
-<li><span lang="es">El nombre va en may&#250;sculas espaciadas con el degrad&#233;: GAMERSITO.</span><span lang="en">The name is written in spaced capitals with the gradient: GAMERSITO.</span></li>
+<li><span lang="es">Un &#237;cono, una idea: el mismo dibujo siempre significa lo mismo en toda la app.</span><span lang="en">One icon, one idea: the same drawing always means the same thing across the app.</span></li>
+<li><span lang="es">Se muestran a 16, 20 o 24 px; el trazo se escala con el &#237;cono, nunca m&#225;s fino que 1,5 px en pantalla.</span><span lang="en">Shown at 16, 20 or 24 px; the stroke scales with the icon, never thinner than 1.5 px on screen.</span></li>
+<li><span lang="es">Con texto al lado, el &#237;cono va a la izquierda. Solo &#237;cono: siempre con una ayuda (tooltip) que diga qu&#233; hace.</span><span lang="en">With text, the icon goes on the left. Icon only: always with a tooltip saying what it does.</span></li>
+<li><span lang="es">Los botones de Claude llevan su chispa naranja en la esquina, sobre el &#237;cono de la acci&#243;n. Es lo &#250;nico que no va en verde.</span><span lang="en">Claude&#39;s buttons carry its orange spark in the corner, over the action icon. It is the only thing that is not green.</span></li>
+<li><span lang="es">Un &#237;cono nuevo se agrega a UiIcons con el mismo estilo; la gu&#237;a lo muestra sola.</span><span lang="en">A new icon is added to UiIcons in the same style; the guide shows it by itself.</span></li>
+</ul>
+<h2><span lang="es">Im&#225;genes</span><span lang="en">Imagery</span></h2>
+<ul>
+<li><span lang="es">Portadas de juegos: las del propio juego (p. ej. su pantalla de carga) o las de la tienda donde se compr&#243;. Nunca recortadas de m&#225;s, retocadas ni recoloreadas: son de quien hizo el juego.</span><span lang="en">Game covers: the game&#39;s own (e.g. its splash screen) or the store&#39;s where it was bought. Never over-cropped, retouched or recoloured: they belong to whoever made the game.</span></li>
+<li><span lang="es">Si un juego no tiene portada se muestra su &#237;cono o sus iniciales sobre una superficie; no se inventa una imagen.</span><span lang="en">If a game has no cover, show its icon or initials on a surface; never invent an image.</span></li>
+<li><span lang="es">Capturas: de la app real con datos reales, en el tema oscuro, sin datos personales (nombres de usuario, rutas, mails). Recortadas al contenido, sin marcos de ventana falsos.</span><span lang="en">Screenshots: of the real app with real data, in the dark theme, with no personal data (user names, paths, emails). Cropped to the content, no fake window frames.</span></li>
+<li><span lang="es">El gato es el &#250;nico personaje. Aparece en el logo y en la p&#225;gina 404, siempre igual; no se redibuja, no se viste ni se anima.</span><span lang="en">The cat is the only character. It appears in the logo and on the 404 page, always the same; it is not redrawn, dressed up or animated.</span></li>
+<li><span lang="es">No usar: fotos de stock, im&#225;genes generadas que imiten un juego o una marca, logos de otras empresas fuera de sus propias portadas, ni personajes de juegos como decoraci&#243;n.</span><span lang="en">Don&#39;t use: stock photos, generated images that imitate a game or a brand, other companies&#39; logos outside their own covers, or game characters as decoration.</span></li>
 </ul>
 <h2><span lang="es">Voz y tono</span><span lang="en">Voice and tone</span></h2>
 <ul>

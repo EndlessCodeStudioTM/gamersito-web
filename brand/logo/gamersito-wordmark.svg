@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="80" viewBox="0 0 480 80" role="img" aria-label="GAMERSITO">
+<!-- Generated from brand/tokens.json by app/tools/Gamersito.Brand. Do not edit by hand. -->
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#6af5b0"/><stop offset="50%" stop-color="#3ddc97"/><stop offset="100%" stop-color="#2fa7e0"/></linearGradient></defs>
+<text x="240" y="54" text-anchor="middle" font-family="&quot;Segoe UI Variable Text&quot;, &quot;Segoe UI&quot;, system-ui, -apple-system, &quot;SF Pro Text&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="7" fill="url(#brand)">GAMERSITO</text>
+</svg>
