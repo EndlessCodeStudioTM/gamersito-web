@@ -2,6 +2,24 @@
 // (the release script refuses to publish a version without one).
 window.GAMERSITO_CHANGELOG = [
   {
+    version: "0.48.0",
+    date: "2026-12-10",
+    es: [
+      "Idioma: elegí español o inglés en Equipo; arranca con el de tu Windows.",
+      "Botón para ver solo iconos, solo texto o los dos.",
+      "Un puntito rojo te avisa cuando hay una versión nueva.",
+      "En vivo: el código QR para abrirlo en el celu está ahí mismo, y la app y la web muestran exactamente las mismas cards, con agrupación automática y orden a tu gusto.",
+      "Páginas de Privacidad y Términos.",
+    ],
+    en: [
+      "Language: pick Spanish or English in Device; it starts with your Windows one.",
+      "A button to show icons only, text only or both.",
+      "A small red dot tells you when there's a new version.",
+      "Live: the QR code to open it on your phone is right there, and the app and the web show exactly the same cards, with automatic grouping and your own order.",
+      "Privacy and Terms pages.",
+    ],
+  },
+  {
     version: "0.47.0",
     date: "2026-12-10",
     es: [
