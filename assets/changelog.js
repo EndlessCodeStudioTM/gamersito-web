@@ -2,6 +2,20 @@
 // (the release script refuses to publish a version without one).
 window.GAMERSITO_CHANGELOG = [
   {
+    version: "0.51.1",
+    date: "2026-12-10",
+    es: [
+      "Menú lateral más compacto: entran más juegos y los launchers quedan guardados en un solo botón.",
+      "El estado del registrador se muestra en el idioma de la app.",
+      "El idioma elegido ya no se cambia solo al de Windows.",
+    ],
+    en: [
+      "A more compact side menu: more games fit, and launchers are tucked behind one button.",
+      "The recorder's status is shown in the app's language.",
+      "The chosen language no longer switches to Windows' on its own.",
+    ],
+  },
+  {
     version: "0.51.0",
     date: "2026-12-10",
     es: [
