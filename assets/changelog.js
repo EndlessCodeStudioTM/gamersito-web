@@ -2,6 +2,24 @@
 // (the release script refuses to publish a version without one).
 window.GAMERSITO_CHANGELOG = [
   {
+    version: "0.49.0",
+    date: "2026-12-10",
+    es: [
+      "Diseño renovado: botones más claros, íconos en verde y el foco del joystick bien visible desde el sillón.",
+      "Botón para ver solo iconos o iconos y texto; en solo iconos, el menú de juegos también se achica.",
+      "Actualizaciones: buscalas cuando quieras desde Equipo, y elegí si Gamersito las busca solo.",
+      "Los botones de Claude ahora se distinguen: lupa para analizar, varita para optimizar.",
+      "Nueva dirección de la web: gamersito.ecstudio.cc.",
+    ],
+    en: [
+      "Refreshed design: clearer buttons, green icons and a gamepad focus you can see from the couch.",
+      "A button to show icons only or icons and text; with icons only, the game menu shrinks too.",
+      "Updates: check whenever you want from Device, and choose whether Gamersito looks on its own.",
+      "The Claude buttons now tell apart: a magnifier to analyze, a wand to optimize.",
+      "New website address: gamersito.ecstudio.cc.",
+    ],
+  },
+  {
     version: "0.48.0",
     date: "2026-12-10",
     es: [
