@@ -43,6 +43,7 @@
       if (node.tagName === "SOURCE") node.srcset = src; else node.src = src;
     });
     fillRelease();
+    renderChangelog();
     document.title = t("meta.title");
     if (description) description.content = t("meta.description");
     document.querySelectorAll(".lang button").forEach(button =>
@@ -63,6 +64,39 @@
       const value = values[node.dataset.release];
       if (value) node.textContent = value;
     });
+  }
+
+  // Version history from changelog.js, in the current language.
+  function renderChangelog() {
+    const list = document.getElementById("changelog");
+    const entries = window.GAMERSITO_CHANGELOG;
+    if (!list || !Array.isArray(entries)) return;
+    const dateFormat = new Intl.DateTimeFormat(LANGS[current], { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+    list.replaceChildren(...entries.map((entry, index) => {
+      const item = document.createElement("li");
+      const head = document.createElement("div");
+      head.className = "ver";
+      const version = document.createElement("b");
+      version.textContent = entry.version;
+      const date = document.createElement("time");
+      date.dateTime = entry.date;
+      date.textContent = dateFormat.format(new Date(entry.date + "T00:00:00Z"));
+      head.append(version, date);
+      if (index === 0) {
+        const latest = document.createElement("span");
+        latest.className = "latest";
+        latest.textContent = current === "en" ? "Latest" : "Última";
+        head.append(latest);
+      }
+      const changes = document.createElement("ul");
+      (entry[current] || entry.es || []).forEach(text => {
+        const line = document.createElement("li");
+        line.textContent = text;
+        changes.append(line);
+      });
+      item.append(head, changes);
+      return item;
+    }));
   }
 
   // Feedback form: posts to the feedback service named in release.js. No account, no tracking.

@@ -52,6 +52,7 @@
       <a href="#como-funciona" data-i="nav.how">Cómo funciona</a>
       <a href="#para-quien" data-i="nav.who">Para quién</a>
       <a href="#privacidad" data-i="nav.privacy">Privacidad</a>
+      <a href="#novedades" data-i="nav.news">Novedades</a>
       <a href="#preguntas" data-i="nav.faq">Preguntas</a>
     </div>
     <div class="end">
@@ -68,7 +69,9 @@
     <a href="#como-funciona" data-i="nav.how">Cómo funciona</a>
     <a href="#para-quien" data-i="nav.who">Para quién</a>
     <a href="#privacidad" data-i="nav.privacy">Privacidad</a>
-    <a href="#preguntas" data-i="nav.faq">Preguntas</a>
+    <a href="#novedades" data-i="nav.news">Novedades</a>
+      <a href="#preguntas" data-i="nav.faq">Preguntas</a>
+    <a href="#comentarios" data-i="nav.feedback">Comentarios</a>
     <a class="btn primary" href="#descargar" data-i="nav.download">Descargar</a>
   </div>
 </nav>
@@ -88,6 +91,7 @@
       </div>
       <div class="fine"><span data-i="hero.os">Windows 10 y 11 (64 bits)</span><span><span data-release="size">35</span> MB</span><span data-i="hero.noAccount">Sin crear cuenta</span></div>
       <p class="soon"><span class="soon-tag">macOS</span> <span data-i="hero.mac">Versión para Mac: próximamente.</span></p>
+      <a class="news-pill" href="#comentarios"><b data-i="hero.newTag">Nuevo</b> <span data-i="hero.newText">Ahora podés dejarnos tu comentario</span> <span aria-hidden="true">→</span></a>
     </div>
 
     <div class="stage" aria-hidden="true">
@@ -292,7 +296,7 @@
       <div>
         <span class="eyebrow" data-i="download.eyebrow">Descargar</span>
         <h2 data-i="download.title">Probalo hoy. <span class="grad">Es gratis.</span></h2>
-        <p data-i="download.text">Esta es la primera versión pública: anda bien, pero todavía es una beta. Si algo falla o se te ocurre una mejora, nos sirve muchísimo saberlo.</p>
+        <p data-i="download.text">Anda bien, pero todavía es una beta y se actualiza sola seguido. Si algo falla o se te ocurre una mejora, <a href="#comentarios">contanos</a>: nos sirve muchísimo.</p>
         <a class="btn primary" href="https://github.com/EndlessCodeStudioTM/gamersito-web/releases/latest/download/Gamersito-Setup.exe">
           <svg aria-hidden="true"><use href="#i-download"/></svg> <span data-i="download.button">Descargar Gamersito <span data-release="short">0.46</span></span>
         </a>
@@ -310,6 +314,17 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="novedades">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i="news.eyebrow">Novedades</span>
+      <h2 data-i="news.title">Siempre <span class="grad">mejorando.</span></h2>
+      <p data-i="news.lead">Cada versión nueva llega sola a la app. Esto es lo que fue cambiando.</p>
+    </div>
+    <ol class="timeline reveal" id="changelog"></ol>
   </div>
 </section>
 
@@ -375,6 +390,7 @@
 </div>
 
 <script src="assets/release.js"></script>
+<script src="assets/changelog.js"></script>
 <script src="assets/i18n-en.js"></script>
 <script src="assets/site.js"></script>
 </body>

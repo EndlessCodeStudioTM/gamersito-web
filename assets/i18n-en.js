@@ -10,6 +10,13 @@ window.GAMERSITO_EN = {
   "nav.who": "Who it's for",
   "nav.privacy": "Privacy",
   "nav.faq": "FAQ",
+  "nav.news": "What's new",
+  "nav.feedback": "Feedback",
+  "hero.newTag": "New",
+  "hero.newText": "You can now leave us feedback",
+  "news.eyebrow": "What's new",
+  "news.title": "Always <span class=\"grad\">getting better.</span>",
+  "news.lead": "Every new version reaches the app by itself. Here's what has changed.",
   "nav.download": "Download",
   "nav.menu": "Menu",
 
@@ -123,7 +130,7 @@ window.GAMERSITO_EN = {
 
   "download.eyebrow": "Download",
   "download.title": "Try it today. <span class=\"grad\">It's free.</span>",
-  "download.text": "This is the first public release: it works well, but it's still a beta. If something breaks or you think of an improvement, we'd love to hear it.",
+  "download.text": "It works well, but it's still a beta and it updates itself often. If something breaks or you think of an improvement, <a href=\"#comentarios\">tell us</a>: it helps a lot.",
   "download.button": "Download Gamersito <span data-release=\"short\">0.46</span>",
   "download.note": "Windows may warn that the app is “unrecognized” because it isn't signed yet. Press <b>More info → Run anyway</b>. You can verify the file with its SHA-256 code.",
   "download.version": "Version",
