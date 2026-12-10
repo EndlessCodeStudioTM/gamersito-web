@@ -176,6 +176,7 @@ window.GAMERSITO_EN = {
   "fb.short": "Write a little more, please.",
   "fb.busy": "Too many in a row. Try again in a minute.",
   "fb.error": "It didn't go through. Check your connection and try again.",
+  "footer.madeBy": "Made by",
   "footer.feedback": "Leave feedback",
   "faq.q9": "Is there a Mac version?",
   "faq.a9": "Not yet, but it's on the way. For now Gamersito runs on Windows 10 and 11.",

@@ -418,3 +418,7 @@ nav.top .end { display: flex; align-items: center; gap: 12px; }
 .timeline .latest { font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #06231a; background: var(--brand); padding: 3px 9px; border-radius: 999px; }
 .timeline ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); display: grid; gap: 6px; }
 @media (max-width: 640px) { .timeline > li { padding: 16px 16px; } }
+
+/* Made by */
+.made-by { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; margin: 18px 0 4px; color: var(--muted); font-size: 14px; }
+.made-by img { height: 41px; width: auto; display: block; }
