@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gamersito — tus juegos, medidos y afinados</title>
+<meta name="description" content="Gamersito registra cada partida sola (FPS, tirones, temperaturas, batería) y te ayuda a dejar cada juego en su punto. Gratis para siempre, sin cuentas y sin recopilar datos personales.">
+<meta name="theme-color" content="#0b0e14">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gamersito — tus juegos, medidos y afinados">
+<meta property="og:description" content="Registro automático de cada partida, monitor en vivo desde el celu y configuraciones para compartir. Gratis, sin cuentas, sin rastreo.">
+<meta property="og:image" content="assets/monitor-en-vivo.jpg">
+<link rel="icon" type="image/png" href="assets/gamersito.png">
+<link rel="apple-touch-icon" href="assets/gamersito.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip btn small" href="#main" data-i="nav.skip">Ir al contenido</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-2-4-6-3-5 0m5 0c2-4 6-3 5 0"/></symbol>
+    <symbol id="i-user-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 4-6 8-6s8 2 8 6M3 3l18 18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3zM9 12l2 2 4-4"/></symbol>
+    <symbol id="i-pad" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 8h10a5 5 0 0 1 4.9 6l-.6 3a2.5 2.5 0 0 1-4.3 1.2L15 16H9l-2 2.2A2.5 2.5 0 0 1 2.7 17l-.6-3A5 5 0 0 1 7 8zM8 11v3M6.5 12.5h3M15.5 12h.01M17.5 13.5h.01"/></symbol>
+    <symbol id="i-record" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 15l4-5 3 3 5-7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8 2h8a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="12" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M5 8l-3 6h6L5 8zM19 8l-3 6h6l-3-6zM5 8h14"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 2 9 5v10l-9 5-9-5V7l9-5zM12 12l9-5M12 12 3 7M12 12v10"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+    <symbol id="i-handheld" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2 9a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V9zM7 6v12M17 6v12"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v11H4zM2 19h20"/></symbol>
+    <symbol id="i-gpu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2 7h20v10H2zM5 17v3M9 17v3"/><circle cx="9" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="16" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-friends" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM2 21c0-4 3-6 7-6s7 2 7 6M17 3a4 4 0 0 1 0 8M19 15c2 .6 3 2.6 3 6"/></symbol>
+  </defs>
+</svg>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="assets/gamersito.png" alt="" width="38" height="38"><span class="grad">GAMERSITO</span></a>
+    <div class="links">
+      <a href="#que-hace" data-i="nav.features">Qué hace</a>
+      <a href="#como-funciona" data-i="nav.how">Cómo funciona</a>
+      <a href="#para-quien" data-i="nav.who">Para quién</a>
+      <a href="#privacidad" data-i="nav.privacy">Privacidad</a>
+      <a href="#preguntas" data-i="nav.faq">Preguntas</a>
+    </div>
+    <div class="end">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true" title="Español (Argentina)">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false" title="English (United States)">EN</button>
+      </div>
+      <a class="btn primary small" href="#descargar" data-i="nav.download">Descargar</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" data-i-label="nav.menu" aria-label="Menú"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div class="menu-panel" id="menu">
+    <a href="#que-hace" data-i="nav.features">Qué hace</a>
+    <a href="#como-funciona" data-i="nav.how">Cómo funciona</a>
+    <a href="#para-quien" data-i="nav.who">Para quién</a>
+    <a href="#privacidad" data-i="nav.privacy">Privacidad</a>
+    <a href="#preguntas" data-i="nav.faq">Preguntas</a>
+    <a class="btn primary" href="#descargar" data-i="nav.download">Descargar</a>
+  </div>
+</nav>
+
+<main id="main">
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge"><b data-i="hero.badge">BETA PÚBLICA</b> <span data-i="hero.version">Versión 0.46 · gratis para siempre</span></span>
+      <h1 data-i="hero.title">Tus juegos,<br><span class="grad">medidos y afinados.</span></h1>
+      <p class="lead" data-i="hero.lead">Gamersito registra cada partida sola —FPS, tirones, temperaturas, batería— y te ayuda a dejar cada juego en su punto. Sin cuentas, sin vueltas y sin pedirte nada a cambio.</p>
+      <div class="actions">
+        <a class="btn primary" id="heroDownload" href="descargas/Gamersito-Setup-0.46.0.exe" download>
+          <svg aria-hidden="true"><use href="#i-download"/></svg> <span data-i="hero.download">Descargar para Windows</span>
+        </a>
+        <a class="btn" href="#como-funciona" data-i="hero.how">Ver cómo funciona</a>
+      </div>
+      <div class="fine"><span data-i="hero.os">Windows 10 y 11 (64 bits)</span><span>35 MB</span><span data-i="hero.noAccount">Sin crear cuenta</span></div>
+    </div>
+
+    <div class="stage" aria-hidden="true">
+      <div class="glass live">
+        <div class="head"><span class="t" data-i="mock.title">EN VIVO · TU PARTIDA</span><span class="pulse" data-i="mock.live">en vivo</span></div>
+        <div class="fps">
+          <strong class="grad">60</strong><small>FPS</small>
+          <div class="sub">1 % low <b>54</b><br>frame time <b data-i="mock.frame">16,7 ms</b></div>
+        </div>
+        <svg class="spark" viewBox="0 0 400 110" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="sparkStroke" x1="0" x2="1"><stop offset="0" stop-color="#5ef2a8"/><stop offset=".5" stop-color="#4cc38a"/><stop offset="1" stop-color="#3aa7d9"/></linearGradient>
+            <linearGradient id="sparkFill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#4cc38a" stop-opacity=".35"/><stop offset="1" stop-color="#4cc38a" stop-opacity="0"/></linearGradient>
+          </defs>
+          <path class="fill" d="M0 40 C20 38 30 44 50 40 S80 30 100 36 S130 70 150 42 S180 34 200 38 S230 46 250 40 S280 28 300 34 S330 52 350 38 S380 32 400 36 V110 H0 Z"/>
+          <path class="line" d="M0 40 C20 38 30 44 50 40 S80 30 100 36 S130 70 150 42 S180 34 200 38 S230 46 250 40 S280 28 300 34 S330 52 350 38 S380 32 400 36"/>
+        </svg>
+        <div class="tiles">
+          <div class="tile">
+            <div class="k" data-i="mock.cpu">Procesador</div>
+            <div class="v">
+              <svg class="ring" viewBox="0 0 36 36"><circle cx="18" cy="18" r="14" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="4"/><circle cx="18" cy="18" r="14" fill="none" stroke="#f2b84b" stroke-width="4" stroke-linecap="round" stroke-dasharray="62 88" transform="rotate(135 18 18)"/></svg>
+              71<small>°C</small>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="k" data-i="mock.fan">Ventilador</div>
+            <div class="v">
+              <svg class="fan" viewBox="0 0 24 24"><g fill="currentColor"><path d="M12 12c0-4 1-8 4-8s2 5-4 8z"/><path d="M12 12c4 0 8 1 8 4s-5 2-8-4z"/><path d="M12 12c0 4-1 8-4 8s-2-5 4-8z"/><path d="M12 12c-4 0-8-1-8-4s5-2 8 4z"/></g><circle cx="12" cy="12" r="1.8" fill="#0b0e14"/></svg>
+              4200<small>rpm</small>
+            </div>
+          </div>
+          <div class="tile">
+            <div class="k" data-i="mock.battery">Batería</div>
+            <div class="v"><span class="battery"><i></i></span>87<small>%</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="glass verdict">
+        <div class="row">
+          <div class="check">✓</div>
+          <div><b data-i="mock.optimized">Optimizado</b><span data-i="mock.optimizedText">3 partidas parejas al tope de FPS: no hace falta seguir tocando.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="promise reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-gift"/></svg></div><div><b data-i="promise.free">Gratis, siempre</b><span data-i="promise.freeText">Sin versión paga ni publicidad.</span></div></div>
+    <div class="promise reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-user-off"/></svg></div><div><b data-i="promise.noAccount">Sin cuentas</b><span data-i="promise.noAccountText">No te pide mail ni registro.</span></div></div>
+    <div class="promise reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-shield"/></svg></div><div><b data-i="promise.data">Tus datos son tuyos</b><span data-i="promise.dataText">Quedan en tu PC. Nada de rastreo.</span></div></div>
+    <div class="promise reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-pad"/></svg></div><div><b data-i="promise.pad">Hecho para joystick</b><span data-i="promise.padText">Se maneja entero desde el mando.</span></div></div>
+  </div>
+</div>
+
+<section class="showcase">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i="live.eyebrow">Monitor en vivo</span>
+      <h2 data-i="live.title">Mirá tu partida desde el celu, <span class="grad">mientras jugás.</span></h2>
+      <p data-i="live.text">Escaneás un código QR y el teléfono, la tablet o la otra compu muestran en tiempo real los FPS, las temperaturas, los ventiladores y el consumo. Sin instalar nada y solo dentro de la red de tu casa.</p>
+    </div>
+    <div class="frame reveal">
+      <picture>
+        <source media="(max-width: 640px)" srcset="assets/monitor-en-vivo-movil.jpg" data-src-en="assets/live-monitor-mobile.jpg" data-src-es="assets/monitor-en-vivo-movil.jpg" width="640" height="760">
+        <img src="assets/monitor-en-vivo.jpg" data-src-en="assets/live-monitor.jpg" data-src-es="assets/monitor-en-vivo.jpg"
+             data-i-alt="live.alt" alt="Monitor en vivo de Gamersito: FPS, configuración del juego y temperaturas con gráficos de los últimos dos minutos" loading="lazy" width="1280" height="760">
+      </picture>
+    </div>
+    <div class="caption reveal">
+      <span class="chip" data-i="live.chip1">Gráficos de los últimos 2 minutos</span>
+      <span class="chip" data-i="live.chip2">Temperaturas y ventiladores</span>
+      <span class="chip" data-i="live.chip3">Radiografía 3D del equipo</span>
+      <span class="chip" data-i="live.chip4">Agrupado inteligente</span>
+      <span class="chip" data-i="live.chip5">Cards que ordenás a gusto</span>
+    </div>
+  </div>
+</section>
+
+<section id="que-hace">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i="features.eyebrow">Qué hace</span>
+      <h2 data-i="features.title">Todo lo que necesitás para que <span class="grad">cada juego ande bien.</span></h2>
+      <p data-i="features.text">Sin planillas, sin overlays que molestan y sin tener que acordarte de nada.</p>
+    </div>
+    <div class="features">
+      <article class="feature wide reveal" style="--tone: var(--green)">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-record"/></svg></div>
+        <h3 data-i="f.record">Registro automático de cada partida</h3>
+        <p data-i="f.recordText">Abrís el juego y Gamersito empieza a medir solo. Al cerrarlo, la partida aparece con sus FPS, 1 % low, tirones, uso de procesador y gráfica, memoria, temperaturas, batería y consumo. Después ves gráficos de toda la sesión para saber en qué momento cayó.</p>
+      </article>
+      <article class="feature reveal" style="--tone: var(--blue); --glow: rgba(58,167,217,.2)">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></div>
+        <h3 data-i="f.monitor">Monitor en otra pantalla</h3>
+        <p data-i="f.monitorText">FPS, sensores y una radiografía 3D del equipo en el celu o la compu de al lado, actualizados cada segundo.</p>
+      </article>
+      <article class="feature reveal" style="--tone: var(--amber); --glow: rgba(242,184,75,.18)">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-sliders"/></svg></div>
+        <h3 data-i="f.profiles">Perfiles según cómo jugás</h3>
+        <p data-i="f.profilesText">Cada juego puede tener una configuración para batería, otra enchufado y otra con gráfica externa. Tocás “Jugar” y se aplica la que corresponde.</p>
+      </article>
+      <article class="feature reveal" style="--tone: var(--violet); --glow: rgba(167,139,250,.2)">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-compare"/></svg></div>
+        <h3 data-i="f.verdict">¿Ya está optimizado?</h3>
+        <p data-i="f.verdictText">Compara tus partidas y te dice cuándo un juego ya rinde al máximo, para que no sigas tocando opciones de más.</p>
+      </article>
+      <article class="feature reveal" style="--tone: var(--green)">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-share"/></svg></div>
+        <h3 data-i="f.share">Compartí tu configuración</h3>
+        <p data-i="f.shareText">Exportás la configuración de un juego y se la pasás a un amigo. Al importarla, Gamersito comprueba que sea del mismo juego, hace un respaldo y te deja deshacer.</p>
+      </article>
+      <article class="feature reveal" style="--tone: var(--amber); --glow: rgba(242,184,75,.18)">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-grid"/></svg></div>
+        <h3 data-i="f.library">Tus juegos y launchers juntos</h3>
+        <p data-i="f.libraryText">Encuentra los juegos instalados, les pone portada y deja a mano Steam, Epic, Xbox, EA y Ubisoft. Si querés, arranca en pantalla completa al prender la PC, como una consola.</p>
+      </article>
+      <article class="feature reveal" style="--tone: var(--blue); --glow: rgba(58,167,217,.2)">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-cube"/></svg></div>
+        <h3 data-i="f.settings">Configuración del juego, a la vista</h3>
+        <p data-i="f.settingsText">Lee los ajustes gráficos del juego que está abierto —resolución, sombras, sincronización y más— y los muestra en vivo, con buscador.</p>
+      </article>
+      <article class="feature reveal" style="--tone: var(--violet); --glow: rgba(167,139,250,.2)">
+        <div class="ic"><svg aria-hidden="true"><use href="#i-spark"/></svg></div>
+        <h3 data-i="f.ai">Optimización con IA, si querés</h3>
+        <p data-i="f.aiText">Si usás Claude Code, analiza tus partidas y ajusta la configuración del juego. Antes guarda una copia y te deja deshacer. Es opcional: sin Claude, todo lo demás funciona igual.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i="how.eyebrow">Cómo funciona</span>
+      <h2 data-i="how.title">Cuatro pasos y <span class="grad">te olvidás.</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h3 data-i="how.s1">Instalalo</h3><p data-i="how.s1Text">Descargás el instalador y lo abrís. No pide cuenta ni datos.</p></div>
+      <div class="step reveal"><h3 data-i="how.s2">Sumá tus juegos</h3><p data-i="how.s2Text">“Buscar juegos” los encuentra solos, o elegís el programa de cualquier juego a mano.</p></div>
+      <div class="step reveal"><h3 data-i="how.s3">Activá el registro</h3><p data-i="how.s3Text">En “Equipo”, un toque en “Instalar y arrancar”. Windows pide permiso de administrador una sola vez.</p></div>
+      <div class="step reveal"><h3 data-i="how.s4">Jugá</h3><p data-i="how.s4Text">Al cerrar el juego, la partida aparece sola con todos sus números. Nada más.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="para-quien">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i="who.eyebrow">Para quién</span>
+      <h2 data-i="who.title">Para cualquiera que juegue en Windows <span class="grad">y quiera que ande mejor.</span></h2>
+      <p data-i="who.text">No hace falta saber de hardware. Si te gusta mirar números, hay muchísimos; si no, Gamersito te dice lo importante.</p>
+    </div>
+    <div class="audience">
+      <div class="who reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-handheld"/></svg></div><div><h3 data-i="who.handheld">Consolas portátiles con Windows</h3><p data-i="who.handheldText">Para exprimir la batería sin perder fluidez, con una interfaz pensada para pantalla chica y joystick.</p></div></div>
+      <div class="who reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-laptop"/></svg></div><div><h3 data-i="who.pc">Notebooks y PCs gamer</h3><p data-i="who.pcText">Para ver de verdad cómo rinde cada juego, qué temperatura alcanza el equipo y qué cambió entre una partida y otra.</p></div></div>
+      <div class="who reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-gpu"/></svg></div><div><h3 data-i="who.egpu">Equipos con gráfica externa</h3><p data-i="who.egpuText">Detecta cuándo jugás con la gráfica externa o con la integrada y aplica la configuración correcta para cada caso.</p></div></div>
+      <div class="who reveal"><div class="ic"><svg aria-hidden="true"><use href="#i-friends"/></svg></div><div><h3 data-i="who.friends">Grupos de amigos</h3><p data-i="who.friendsText">El que ya dejó el juego perfecto le pasa su configuración a los demás. Un archivo y listo.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="simple">
+  <div class="wrap reveal">
+    <span class="eyebrow" data-i="simple.eyebrow">Simple de verdad</span>
+    <h2 style="margin-top:14px" data-i="simple.title">Abrís. Jugás. <span class="grad">Listo.</span></h2>
+    <p data-i="simple.text">Gamersito trabaja en segundo plano y no te llena la pantalla de cosas. Es una app nativa y liviana, sin navegador escondido adentro, que se maneja con el mouse, el teclado o el joystick.</p>
+    <div class="keys"><span class="key" data-i="simple.k1">A · elegir</span><span class="key" data-i="simple.k2">B · volver</span><span class="key" data-i="simple.k3">LB / RB · cambiar de página</span><span class="key" data-i="simple.k4">Y · actualizar</span></div>
+  </div>
+</section>
+
+<section id="privacidad">
+  <div class="wrap">
+    <div class="privacy-card reveal">
+      <span class="eyebrow" data-i="privacy.eyebrow">Privacidad</span>
+      <h2 data-i="privacy.title">No te pedimos nada. <span class="grad">No sabemos nada de vos.</span></h2>
+      <div class="vows">
+        <div class="vow"><div class="no" data-i="privacy.v1k">NO PIDE</div><h3 data-i="privacy.v1">Información personal</h3><p data-i="privacy.v1Text">Sin cuenta, sin mail, sin nombre, sin registrarte en ningún lado. Lo instalás y lo usás.</p></div>
+        <div class="vow"><div class="no" data-i="privacy.v2k">NO RECOPILA</div><h3 data-i="privacy.v2">Datos de uso</h3><p data-i="privacy.v2Text">No hay telemetría, estadísticas de uso ni rastreadores. Tus partidas se guardan en tu PC, en Documentos\Gamersito.</p></div>
+        <div class="vow"><div class="no" data-i="privacy.v3k">NO COMPARTE</div><h3 data-i="privacy.v3">Nada con nadie</h3><p data-i="privacy.v3Text">No vendemos ni pasamos datos a terceros. No tenemos servidores donde guardar nada tuyo.</p></div>
+      </div>
+      <div class="ledger">
+        <h3 data-i="privacy.ledger">Para que sepas exactamente cuándo se conecta a internet:</h3>
+        <ul>
+          <li data-i="privacy.l1"><b>Portadas:</b> busca la imagen de cada juego en el catálogo público de Steam enviando solo el nombre del juego. Se puede apagar.</li>
+          <li data-i="privacy.l2"><b>Monitor en vivo:</b> viene apagado. Si lo encendés, funciona solo dentro de la red de tu casa y con una clave.</li>
+          <li data-i="privacy.l3"><b>Claude (opcional):</b> solo si lo instalás y tocás “Analizar” u “Optimizar”. Usa tu propia cuenta y envía los datos de ese juego.</li>
+          <li data-i="privacy.l4"><b>Esta página:</b> no usa cookies, analíticas ni fuentes externas.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="descargar">
+  <div class="wrap">
+    <div class="download-card reveal">
+      <div>
+        <span class="eyebrow" data-i="download.eyebrow">Descargar</span>
+        <h2 data-i="download.title">Probalo hoy. <span class="grad">Es gratis.</span></h2>
+        <p data-i="download.text">Esta es la primera versión pública: anda bien, pero todavía es una beta. Si algo falla o se te ocurre una mejora, nos sirve muchísimo saberlo.</p>
+        <a class="btn primary" href="descargas/Gamersito-Setup-0.46.0.exe" download>
+          <svg aria-hidden="true"><use href="#i-download"/></svg> <span data-i="download.button">Descargar Gamersito 0.46</span>
+        </a>
+        <div class="note" data-i="download.note">Windows puede avisar que la app “no se reconoce” porque todavía no está firmada. Tocá <b>Más información → Ejecutar de todas formas</b>. Podés verificar el archivo con el código SHA-256.</div>
+      </div>
+      <div class="meta">
+        <div class="row"><span data-i="download.version">Versión</span><b data-i="download.versionValue">0.46.0 (beta)</b></div>
+        <div class="row"><span data-i="download.system">Sistema</span><b data-i="download.systemValue">Windows 10 y 11, 64 bits</b></div>
+        <div class="row"><span data-i="download.size">Tamaño</span><b>35 MB</b></div>
+        <div class="row"><span data-i="download.price">Precio</span><b data-i="download.priceValue">Gratis, siempre</b></div>
+        <div class="hash">
+          <code id="sha">CA5636495EF69E232F7B9042DB1913FA9A71AB1020C9FD392C35CA8A71BFC5EF</code>
+          <button class="btn small" type="button" id="copySha" data-i="download.copy">Copiar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="preguntas">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i="faq.eyebrow">Preguntas</span>
+      <h2 data-i="faq.title">Lo que <span class="grad">nos suelen preguntar.</span></h2>
+    </div>
+    <div class="faq">
+      <details class="reveal"><summary data-i="faq.q1">¿Es gratis de verdad?</summary><p data-i="faq.a1">Sí. Gamersito es gratis y va a seguir siéndolo: sin versión paga, sin publicidad y sin funciones bloqueadas.</p></details>
+      <details class="reveal"><summary data-i="faq.q2">¿Con qué juegos funciona?</summary><p data-i="faq.a2">Con los juegos de Windows en general. Los busca entre los que tenés instalados, y si alguno no aparece lo agregás eligiendo su programa (.exe).</p></details>
+      <details class="reveal"><summary data-i="faq.q3">¿Sirve con mi equipo?</summary><p data-i="faq.a3">Funciona con procesadores y gráficas de cualquier marca. Lo que puede variar es cuántos sensores informa cada equipo: algunos muestran más temperaturas o ventiladores que otros.</p></details>
+      <details class="reveal"><summary data-i="faq.q4">¿Cambia algo de mi PC?</summary><p data-i="faq.a4">Solo cambia la configuración de un juego cuando vos lo pedís (al aplicar un perfil, importar una configuración u optimizar), y antes guarda una copia para poder deshacer. No toca drivers. A Windows solo le suma lo que vos activás: la tarea que registra las partidas, el inicio automático o el permiso de red del monitor en vivo.</p></details>
+      <details class="reveal"><summary data-i="faq.q5">¿Por qué pide permiso de administrador?</summary><p data-i="faq.a5">Para medir los cuadros por segundo de los juegos, el registro de partidas necesita ese permiso. Lo pide una sola vez, cuando lo activás.</p></details>
+      <details class="reveal"><summary data-i="faq.q6">¿Necesito Claude para usarlo?</summary><p data-i="faq.a6">No. El análisis y la optimización con IA son opcionales y usan tu propia cuenta de Claude Code. El registro de partidas, el monitor en vivo, los perfiles y todo lo demás funcionan sin IA.</p></details>
+      <details class="reveal"><summary data-i="faq.q7">¿Dónde quedan mis datos?</summary><p data-i="faq.a7">En tu PC, en la carpeta Documentos\Gamersito. Podés mirarlos, copiarlos o borrarlos cuando quieras.</p></details>
+      <details class="reveal"><summary data-i="faq.q8">¿Está en inglés?</summary><p data-i="faq.a8">Sí. La app y esta página están en español y en inglés.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="assets/gamersito.png" alt="" width="38" height="38"><span class="grad">GAMERSITO</span></a>
+    <p data-i="footer.text">Gratis y sin rastreo. Esta página no usa cookies.<br>Mide los cuadros por segundo con PresentMon, de Intel.</p>
+    <p>© <span id="year">2026</span> Gamersito</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock" aria-hidden="true">
+  <img src="assets/gamersito.png" alt="">
+  <div class="txt"><b>Gamersito 0.46</b><span data-i="dock.text">Gratis · Windows</span></div>
+  <a class="btn primary" href="descargas/Gamersito-Setup-0.46.0.exe" download tabindex="-1">
+    <svg aria-hidden="true"><use href="#i-download"/></svg> <span data-i="dock.button">Descargar</span>
+  </a>
+</div>
+
+<script src="assets/i18n-en.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
