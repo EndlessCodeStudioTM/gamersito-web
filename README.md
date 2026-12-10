@@ -7,7 +7,7 @@ Página estática, sin dependencias ni servicios externos (sin cookies, analíti
 - Los botones de descarga apuntan al instalador de la última versión publicada en GitHub Releases (`releases/latest/download/Gamersito-Setup.exe`). `descargas/` es solo local y no se sube.
 
 ## Publicar
-Se publica sola con GitHub Pages desde la rama `main` de este repo: https://endlesscodestudiotm.github.io/gamersito-web/
+Se publica sola con GitHub Pages desde la rama `main` de este repo: https://gamersito.ecstudio.cc/
 
 ## Nueva versión del instalador
 1. Creá un release nuevo en este repo (por ejemplo `v0.47.0`) y subí el instalador con el nombre fijo `Gamersito-Setup.exe`. Los botones apuntan siempre al último release, así que no hay que tocar los enlaces.

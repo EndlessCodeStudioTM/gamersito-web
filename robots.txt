@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://endlesscodestudiotm.github.io/gamersito-web/sitemap.xml
+Sitemap: https://gamersito.ecstudio.cc/sitemap.xml

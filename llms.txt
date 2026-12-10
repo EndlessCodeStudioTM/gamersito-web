@@ -17,12 +17,12 @@
 - No accounts, cookies, analytics or tracking.
 
 ## Links
-- [Home page (Spanish)](https://endlesscodestudiotm.github.io/gamersito-web/)
-- [Home page (English)](https://endlesscodestudiotm.github.io/gamersito-web/?lang=en)
+- [Home page (Spanish)](https://gamersito.ecstudio.cc/)
+- [Home page (English)](https://gamersito.ecstudio.cc/?lang=en)
 - [Download the latest installer](https://github.com/EndlessCodeStudioTM/gamersito-web/releases/latest/download/Gamersito-Setup.exe)
 - [Release notes](https://github.com/EndlessCodeStudioTM/gamersito-web/releases)
-- [Privacy policy](https://endlesscodestudiotm.github.io/gamersito-web/privacidad.html)
-- [Terms of use](https://endlesscodestudiotm.github.io/gamersito-web/terminos.html)
+- [Privacy policy](https://gamersito.ecstudio.cc/privacidad.html)
+- [Terms of use](https://gamersito.ecstudio.cc/terminos.html)
 
 ## FAQ
 - Price: free forever, no paid tier.
