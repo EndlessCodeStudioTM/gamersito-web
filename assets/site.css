@@ -1,27 +1,46 @@
 :root {
+    /* brand:web:begin (generated from brand/tokens.json: dotnet run --project app/tools/Gamersito.Brand) */
     --bg: #0b0e14;
-    --bg-2: #10141d;
+    --bg-2: #101722;
+    --line: #232a36;
+    --text: #e8ecf2;
+    --muted: #9aa4b2;
+    --dim: #6c7686;
+    --green: #6af5b0;
+    --teal: #3ddc97;
+    --blue: #2fa7e0;
+    --violet: #a78bfa;
+    --amber: #f0b429;
+    --red: #ef5d5d;
+    --focus: #3ddc97;
+    --brand: linear-gradient(120deg, #6af5b0 0%, #3ddc97 50%, #2fa7e0 100%);
+    --radius-chip: 6px;
+    --radius-control: 10px;
+    --radius-large: 12px;
+    --radius-card: 14px;
+    --radius-dialog: 20px;
+    --radius-web: 22px;
+    --radius-pill: 999px;
+    --radius: 22px;
+    --space-xs: 4px;
+    --space-s: 8px;
+    --space-m: 12px;
+    --space-l: 16px;
+    --space-xl: 24px;
+    --space-xxl: 32px;
+    --font-ui: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "SF Pro Text", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace;
+    /* brand:web:end */
     --panel: rgba(255, 255, 255, .045);
     --panel-2: rgba(255, 255, 255, .07);
     --edge: rgba(255, 255, 255, .09);
-    --text: #e9edf4;
-    --muted: #9aa5b5;
-    --dim: #6c7686;
-    --green: #5ef2a8;
-    --teal: #4cc38a;
-    --blue: #3aa7d9;
-    --violet: #a78bfa;
-    --amber: #f2b84b;
-    --red: #ff6b6b;
-    --brand: linear-gradient(120deg, #5ef2a8 0%, #4cc38a 45%, #3aa7d9 100%);
-    --radius: 22px;
     --max: 1180px;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
-    font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "SF Pro Text", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-family: var(--font-ui);
     color: var(--text);
     background: var(--bg);
     line-height: 1.6;

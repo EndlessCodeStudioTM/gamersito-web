@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<!-- Generated from brand/tokens.json by app/tools/Gamersito.Brand. Do not edit by hand. -->
+<html lang="es-AR" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guía de marca — Gamersito</title>
+<meta name="description" content="Colores, degradé, tipografía, radios, sombras y botones de Gamersito.">
+<meta name="theme-color" content="#0b0e14">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="../assets/gamersito.png">
+<style>
+html[data-lang="es"] [lang="en"],html[data-lang="en"] [lang="es"]{display:none}
+:root{--bg:#0b0e14;--card:#1a202b;--line:#232a36;--edge:rgba(255, 255, 255, 0.11);--text:#e8ecf2;--muted:#9aa4b2;--accent:#3ddc97;--on-accent:#06140d;--focus:#3ddc97;--brand:linear-gradient(120deg, #6af5b0 0%, #3ddc97 50%, #2fa7e0 100%);--control:#1a202b;}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font-family:"Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, "SF Pro Text", Roboto, "Helvetica Neue", Arial, sans-serif;line-height:1.55;background:linear-gradient(160deg, #101722 0%, #0b0e14 50%, #120f1b 100%) fixed;min-height:100vh}
+main{width:min(1100px,calc(100% - 32px));margin:0 auto;padding:28px 0 60px}
+header{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+header img{width:64px;height:64px;border-radius:16px}
+.name{font-weight:800;letter-spacing:.16em;font-size:13px;background:var(--brand);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{margin:0;font-size:32px;line-height:1.15}h2{font-size:20px;margin:40px 0 12px}
+.muted{color:var(--muted)}.lang{margin-left:auto;display:flex;gap:6px}
+.lang button,.btn{font:inherit;color:var(--text);background:var(--control);border:1.5px solid #2c3546;border-radius:10px;min-height:40px;padding:8px 14px;cursor:pointer}
+.lang button[aria-pressed="true"]{border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.card{background:linear-gradient(180deg,#1a202b,#141922);border:1px solid var(--edge);border-radius:14px;padding:14px;box-shadow:0 8px 24px 0 rgba(0, 0, 0, 0.3)}
+.swatch{height:64px;border-radius:10px;border:1px solid var(--edge);margin-bottom:10px}
+.token{font-family:Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace;font-size:12px;color:var(--muted);word-break:break-all}
+.label{font-weight:700}.row{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.primary{background:var(--brand);color:var(--on-accent);border:0;border-radius:12px;min-height:50px;padding:10px 26px;font-weight:700;font-size:18px}
+.quiet{background:transparent;border-color:transparent}.btn:hover{border-color:rgba(61,220,151,.5)}
+.focused{outline:3px solid var(--focus);outline-offset:0}
+.chip{display:inline-block;background:#252a35;border-radius:6px;padding:3px 9px;font-size:12px}
+ul{padding-left:20px}li{margin:4px 0}a{color:var(--accent)}footer{margin-top:48px;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img src="../assets/gamersito.png" alt="Gamersito" width="64" height="64">
+<div><div class="name">GAMERSITO</div><h1><span lang="es">Guía de marca</span><span lang="en">Brand guide</span></h1></div>
+<div class="lang" role="group" aria-label="Idioma / Language"><button type="button" data-lang="es" aria-pressed="true">ES</button><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+</header>
+<p class="muted"><span lang="es">Todo lo que se ve de Gamersito (la app, el monitor en vivo y esta web) sale de estos valores. Esta página se genera sola desde <code>brand/tokens.json</code>: si un valor cambia, cambia en todos lados.</span><span lang="en">Everything Gamersito shows (the app, the live monitor and this site) comes from these values. This page is generated from <code>brand/tokens.json</code>: change a value and it changes everywhere.</span></p>
+<h2><span lang="es">Principios</span><span lang="en">Principles</span></h2>
+<ul>
+<li><span lang="es">Oscuro primero, pensado para leer desde el sill&#243;n con un joystick, en una port&#225;til o en la tele.</span><span lang="en">Dark first, made to be read from the sofa with a gamepad, on a handheld or a TV.</span></li>
+<li><span lang="es">Profundidad con luz y bordes, no con sombras duras. Nada de negro ni blanco puros.</span><span lang="en">Depth from lightness and edges, not hard shadows. Never pure black or pure white.</span></li>
+<li><span lang="es">El mouse es discreto; el foco del joystick, fuerte y siempre visible.</span><span lang="en">Hover is quiet; gamepad focus is loud and always visible.</span></li>
+<li><span lang="es">El degrad&#233; de marca, con moderaci&#243;n: como mucho uno por zona.</span><span lang="en">The brand gradient, sparingly: at most one per area.</span></li>
+<li><span lang="es">Sin modas pasajeras: nada de vidrio por todos lados, neumorfismo ni ne&#243;n de m&#225;s.</span><span lang="en">No passing fads: no glass everywhere, no neumorphism, no neon overload.</span></li>
+</ul>
+<h2><span lang="es">Colores (tema oscuro, el principal)</span><span lang="en">Colours (dark theme, the main one)</span></h2>
+<div class="grid">
+<div class="card"><div class="swatch" style="background:linear-gradient(120deg, #101722 0%, #0b0e14 50%, #120f1b 100%)"></div><div class="label">background</div><div class="muted"><span lang="es">Fondo de la app y de las p&#225;ginas</span><span lang="en">App and page background</span></div><div class="token">#101722 → #0B0E14 → #120F1B</div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(120deg, #1a202b 0%, #141922 100%)"></div><div class="label">surface</div><div class="muted"><span lang="es">Tarjetas (arriba m&#225;s clara)</span><span lang="en">Cards (lighter at the top)</span></div><div class="token">#1A202B → #141922</div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(120deg, #202734 0%, #1a202b 100%)"></div><div class="label">surfaceAlt</div><div class="muted"><span lang="es">Superficie elevada</span><span lang="en">Raised surface</span></div><div class="token">#202734 → #1A202B</div></div>
+<div class="card"><div class="swatch" style="background:#232a36"></div><div class="label">line</div><div class="muted"><span lang="es">L&#237;neas y divisores</span><span lang="en">Lines and dividers</span></div><div class="token">#232A36</div></div>
+<div class="card"><div class="swatch" style="background:rgba(255, 255, 255, 0.11)"></div><div class="label">edge</div><div class="muted"><span lang="es">Borde de las tarjetas</span><span lang="en">Card edge</span></div><div class="token">#1CFFFFFF</div></div>
+<div class="card"><div class="swatch" style="background:#252a35"></div><div class="label">chip</div><div class="muted"><span lang="es">Etiquetas</span><span lang="en">Chips and tags</span></div><div class="token">#252A35</div></div>
+<div class="card"><div class="swatch" style="background:#e8ecf2"></div><div class="label">text</div><div class="muted"><span lang="es">Texto (nunca blanco puro)</span><span lang="en">Text (never pure white)</span></div><div class="token">#E8ECF2</div></div>
+<div class="card"><div class="swatch" style="background:#9aa4b2"></div><div class="label">muted</div><div class="muted"><span lang="es">Texto secundario</span><span lang="en">Secondary text</span></div><div class="token">#9AA4B2</div></div>
+<div class="card"><div class="swatch" style="background:#6c7686"></div><div class="label">dim</div><div class="muted"><span lang="es">Texto apagado</span><span lang="en">Faint text</span></div><div class="token">#6C7686</div></div>
+<div class="card"><div class="swatch" style="background:#3ddc97"></div><div class="label">accent</div><div class="muted"><span lang="es">Verde Gamersito: &#237;conos, casillas, foco</span><span lang="en">Gamersito green: icons, check boxes, focus</span></div><div class="token">#3DDC97</div></div>
+<div class="card"><div class="swatch" style="background:#06140d"></div><div class="label">onAccent</div><div class="muted"><span lang="es">Texto sobre el verde o el degrad&#233;</span><span lang="en">Text on the green or the gradient</span></div><div class="token">#06140D</div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(120deg, #6af5b0 0%, #3ddc97 50%, #2fa7e0 100%)"></div><div class="label">brand</div><div class="muted"><span lang="es">Degrad&#233; de marca</span><span lang="en">Brand gradient</span></div><div class="token">#6AF5B0 → #3DDC97 → #2FA7E0</div></div>
+<div class="card"><div class="swatch" style="background:#5aa9ff"></div><div class="label">secondary</div><div class="muted"><span lang="es">Acento secundario</span><span lang="en">Secondary accent</span></div><div class="token">#5AA9FF</div></div>
+<div class="card"><div class="swatch" style="background:#a78bfa"></div><div class="label">violet</div><div class="muted"><span lang="es">Violeta, solo luces de fondo</span><span lang="en">Violet, background glows only</span></div><div class="token">#A78BFA</div></div>
+<div class="card"><div class="swatch" style="background:#f0b429"></div><div class="label">warning</div><div class="muted"><span lang="es">Advertencia</span><span lang="en">Warning</span></div><div class="token">#F0B429</div></div>
+<div class="card"><div class="swatch" style="background:#ef5d5d"></div><div class="label">danger</div><div class="muted"><span lang="es">Error o peligro</span><span lang="en">Error or danger</span></div><div class="token">#EF5D5D</div></div>
+<div class="card"><div class="swatch" style="background:#3ddc97"></div><div class="label">focus</div><div class="muted"><span lang="es">Anillo de foco (joystick)</span><span lang="en">Focus ring (gamepad)</span></div><div class="token">#3DDC97</div></div>
+<div class="card"><div class="swatch" style="background:#ffffff"></div><div class="label">focusOnBrand</div><div class="muted"><span lang="es">Foco sobre el degrad&#233;</span><span lang="en">Focus on the gradient</span></div><div class="token">#FFFFFF</div></div>
+<div class="card"><div class="swatch" style="background:rgba(61, 220, 151, 0.14)"></div><div class="label">selected</div><div class="muted"><span lang="es">Selecci&#243;n: relleno</span><span lang="en">Selection: fill</span></div><div class="token">#243DDC97</div></div>
+<div class="card"><div class="swatch" style="background:rgba(61, 220, 151, 0.6)"></div><div class="label">selectedEdge</div><div class="muted"><span lang="es">Selecci&#243;n: borde</span><span lang="en">Selection: edge</span></div><div class="token">#993DDC97</div></div>
+</div>
+<h2><span lang="es">Colores (tema claro, solo en la app)</span><span lang="en">Colours (light theme, app only)</span></h2>
+<div class="grid">
+<div class="card"><div class="swatch" style="background:#f4f5f7"></div><div class="label">background</div><div class="muted"><span lang="es">Fondo de la app y de las p&#225;ginas</span><span lang="en">App and page background</span></div><div class="token">#F4F5F7</div></div>
+<div class="card"><div class="swatch" style="background:#ffffff"></div><div class="label">surface</div><div class="muted"><span lang="es">Tarjetas (arriba m&#225;s clara)</span><span lang="en">Cards (lighter at the top)</span></div><div class="token">#FFFFFF</div></div>
+<div class="card"><div class="swatch" style="background:#f0f2f5"></div><div class="label">surfaceAlt</div><div class="muted"><span lang="es">Superficie elevada</span><span lang="en">Raised surface</span></div><div class="token">#F0F2F5</div></div>
+<div class="card"><div class="swatch" style="background:#dde1e7"></div><div class="label">line</div><div class="muted"><span lang="es">L&#237;neas y divisores</span><span lang="en">Lines and dividers</span></div><div class="token">#DDE1E7</div></div>
+<div class="card"><div class="swatch" style="background:#dde1e7"></div><div class="label">edge</div><div class="muted"><span lang="es">Borde de las tarjetas</span><span lang="en">Card edge</span></div><div class="token">#DDE1E7</div></div>
+<div class="card"><div class="swatch" style="background:#e9ecf1"></div><div class="label">chip</div><div class="muted"><span lang="es">Etiquetas</span><span lang="en">Chips and tags</span></div><div class="token">#E9ECF1</div></div>
+<div class="card"><div class="swatch" style="background:#151821"></div><div class="label">text</div><div class="muted"><span lang="es">Texto (nunca blanco puro)</span><span lang="en">Text (never pure white)</span></div><div class="token">#151821</div></div>
+<div class="card"><div class="swatch" style="background:#5d6573"></div><div class="label">muted</div><div class="muted"><span lang="es">Texto secundario</span><span lang="en">Secondary text</span></div><div class="token">#5D6573</div></div>
+<div class="card"><div class="swatch" style="background:#7a8392"></div><div class="label">dim</div><div class="muted"><span lang="es">Texto apagado</span><span lang="en">Faint text</span></div><div class="token">#7A8392</div></div>
+<div class="card"><div class="swatch" style="background:#1f9d62"></div><div class="label">accent</div><div class="muted"><span lang="es">Verde Gamersito: &#237;conos, casillas, foco</span><span lang="en">Gamersito green: icons, check boxes, focus</span></div><div class="token">#1F9D62</div></div>
+<div class="card"><div class="swatch" style="background:#ffffff"></div><div class="label">onAccent</div><div class="muted"><span lang="es">Texto sobre el verde o el degrad&#233;</span><span lang="en">Text on the green or the gradient</span></div><div class="token">#FFFFFF</div></div>
+<div class="card"><div class="swatch" style="background:linear-gradient(120deg, #2bbf7a 0%, #1f8fbf 100%)"></div><div class="label">brand</div><div class="muted"><span lang="es">Degrad&#233; de marca</span><span lang="en">Brand gradient</span></div><div class="token">#2BBF7A → #1F8FBF</div></div>
+<div class="card"><div class="swatch" style="background:#2f7fe0"></div><div class="label">secondary</div><div class="muted"><span lang="es">Acento secundario</span><span lang="en">Secondary accent</span></div><div class="token">#2F7FE0</div></div>
+<div class="card"><div class="swatch" style="background:#7c5ce0"></div><div class="label">violet</div><div class="muted"><span lang="es">Violeta, solo luces de fondo</span><span lang="en">Violet, background glows only</span></div><div class="token">#7C5CE0</div></div>
+<div class="card"><div class="swatch" style="background:#b7791f"></div><div class="label">warning</div><div class="muted"><span lang="es">Advertencia</span><span lang="en">Warning</span></div><div class="token">#B7791F</div></div>
+<div class="card"><div class="swatch" style="background:#d64545"></div><div class="label">danger</div><div class="muted"><span lang="es">Error o peligro</span><span lang="en">Error or danger</span></div><div class="token">#D64545</div></div>
+<div class="card"><div class="swatch" style="background:#1f9d62"></div><div class="label">focus</div><div class="muted"><span lang="es">Anillo de foco (joystick)</span><span lang="en">Focus ring (gamepad)</span></div><div class="token">#1F9D62</div></div>
+<div class="card"><div class="swatch" style="background:#151821"></div><div class="label">focusOnBrand</div><div class="muted"><span lang="es">Foco sobre el degrad&#233;</span><span lang="en">Focus on the gradient</span></div><div class="token">#151821</div></div>
+<div class="card"><div class="swatch" style="background:rgba(31, 157, 98, 0.14)"></div><div class="label">selected</div><div class="muted"><span lang="es">Selecci&#243;n: relleno</span><span lang="en">Selection: fill</span></div><div class="token">#241F9D62</div></div>
+<div class="card"><div class="swatch" style="background:rgba(31, 157, 98, 0.6)"></div><div class="label">selectedEdge</div><div class="muted"><span lang="es">Selecci&#243;n: borde</span><span lang="en">Selection: edge</span></div><div class="token">#991F9D62</div></div>
+</div>
+<h2><span lang="es">Degrad&#233; de marca: d&#243;nde s&#237;</span><span lang="en">Brand gradient: where only</span></h2>
+<div class="card"><div class="swatch" style="height:90px;background:linear-gradient(120deg, #6af5b0 0%, #3ddc97 50%, #2fa7e0 100%)"></div>
+<p><span lang="es">Botón principal, el nombre de la app, el logo, el progreso y la línea principal de los gráficos. En nada más.</span><span lang="en">Primary button, the app name, the logo, progress and the main chart line. Nowhere else.</span></p></div>
+<h2><span lang="es">Tipograf&#237;a</span><span lang="en">Typography</span></h2>
+<p class="token">UI: &quot;Segoe UI Variable Text&quot;, &quot;Segoe UI&quot;, system-ui, -apple-system, &quot;SF Pro Text&quot;, Roboto, &quot;Helvetica Neue&quot;, Arial, sans-serif<br>Mono: Cascadia Mono, Consolas, Menlo, DejaVu Sans Mono, monospace</p>
+<div class="card">
+<div style="font-size:44px;font-weight:800;margin:6px 0">display · 44 px · 800</div>
+<div style="font-size:26px;font-weight:700;margin:6px 0">title · 26 px · 700</div>
+<div style="font-size:18px;font-weight:700;margin:6px 0">heading · 18 px · 700</div>
+<div style="font-size:15px;font-weight:400;margin:6px 0">body · 15 px · 400</div>
+<div style="font-size:13px;font-weight:400;margin:6px 0">caption · 13 px · 400</div>
+<div style="font-size:11px;font-weight:600;margin:6px 0">small · 11 px · 600</div>
+<div style="font-size:12px;font-weight:800;margin:6px 0">label · 12 px · 800</div>
+</div>
+<h2><span lang="es">Radios</span><span lang="en">Radii</span></h2>
+<div class="row">
+<div style="text-align:center"><div style="width:84px;height:84px;background:var(--card);border:1.5px solid var(--accent);border-radius:6px"></div><div class="token">chip 6</div></div>
+<div style="text-align:center"><div style="width:84px;height:84px;background:var(--card);border:1.5px solid var(--accent);border-radius:10px"></div><div class="token">control 10</div></div>
+<div style="text-align:center"><div style="width:84px;height:84px;background:var(--card);border:1.5px solid var(--accent);border-radius:12px"></div><div class="token">large 12</div></div>
+<div style="text-align:center"><div style="width:84px;height:84px;background:var(--card);border:1.5px solid var(--accent);border-radius:14px"></div><div class="token">card 14</div></div>
+<div style="text-align:center"><div style="width:84px;height:84px;background:var(--card);border:1.5px solid var(--accent);border-radius:20px"></div><div class="token">dialog 20</div></div>
+<div style="text-align:center"><div style="width:84px;height:84px;background:var(--card);border:1.5px solid var(--accent);border-radius:22px"></div><div class="token">web 22</div></div>
+<div style="text-align:center"><div style="width:84px;height:84px;background:var(--card);border:1.5px solid var(--accent);border-radius:42px"></div><div class="token">pill 999</div></div>
+</div>
+<h2><span lang="es">Espaciado</span><span lang="en">Spacing</span></h2>
+<div class="card">
+<div class="row" style="margin:6px 0"><div style="width:16px;height:12px;border-radius:4px;background:var(--accent)"></div><span class="token">xs · 4 px</span></div>
+<div class="row" style="margin:6px 0"><div style="width:32px;height:12px;border-radius:4px;background:var(--accent)"></div><span class="token">s · 8 px</span></div>
+<div class="row" style="margin:6px 0"><div style="width:48px;height:12px;border-radius:4px;background:var(--accent)"></div><span class="token">m · 12 px</span></div>
+<div class="row" style="margin:6px 0"><div style="width:64px;height:12px;border-radius:4px;background:var(--accent)"></div><span class="token">l · 16 px</span></div>
+<div class="row" style="margin:6px 0"><div style="width:96px;height:12px;border-radius:4px;background:var(--accent)"></div><span class="token">xl · 24 px</span></div>
+<div class="row" style="margin:6px 0"><div style="width:128px;height:12px;border-radius:4px;background:var(--accent)"></div><span class="token">xxl · 32 px</span></div>
+</div>
+<h2><span lang="es">Sombras</span><span lang="en">Shadows</span></h2>
+<div class="row">
+<div class="card" style="box-shadow:0 8px 24px 0 rgba(0, 0, 0, 0.3);min-width:200px"><div class="label">shadowCard</div><div class="token">0 8 24 0 #4D000000</div></div>
+<div class="card" style="box-shadow:0 6px 18px 0 rgba(61, 220, 151, 0.25);min-width:200px"><div class="label">shadowBrand</div><div class="token">0 6 18 0 #403DDC97</div></div>
+</div>
+<h2><span lang="es">Botones y foco</span><span lang="en">Buttons and focus</span></h2>
+<div class="row">
+<button class="btn primary" type="button"><span lang="es">Jugar</span><span lang="en">Play</span></button>
+<button class="btn" type="button"><span lang="es">Secundario</span><span lang="en">Secondary</span></button>
+<button class="btn quiet" type="button"><span lang="es">Discreto</span><span lang="en">Quiet</span></button>
+<button class="btn focused" type="button"><span lang="es">Con foco</span><span lang="en">Focused</span></button>
+<span class="chip">chip</span>
+</div>
+<ul>
+<li><span lang="es">Principal (uno por zona, p. ej. Jugar): degrad&#233;, texto oscuro, sin borde.</span><span lang="en">Primary (one per area, e.g. Play): gradient, dark text, no edge.</span></li>
+<li><span lang="es">Secundario (el normal): superficie oscura con borde fino que se pone verde con el mouse.</span><span lang="en">Secondary (the default): dark surface with a thin edge that turns green on hover.</span></li>
+<li><span lang="es">Discreto (barra de arriba y men&#250;): sin relleno ni borde hasta que se pasa el mouse.</span><span lang="en">Quiet (top bar and menu): no fill or edge until hovered.</span></li>
+<li><span lang="es">Los &#237;conos dentro de los botones van en verde. Nada de pastillas grises planas.</span><span lang="en">Icons inside buttons are green. No flat grey pills.</span></li>
+</ul>
+<h2><span lang="es">Logo</span><span lang="en">Logo</span></h2>
+<div class="row">
+<img src="../assets/gamersito.png" alt="" width="96" height="96" style="border-radius:24px">
+<img src="../assets/gamersito.png" alt="" width="48" height="48" style="border-radius:12px">
+<img src="../assets/gamersito.png" alt="" width="32" height="32" style="border-radius:8px">
+</div>
+<ul>
+<li><span lang="es">El gato es el logo: sin deformarlo, recolorearlo ni ponerle efectos.</span><span lang="en">The cat is the logo: never stretch, recolour or add effects to it.</span></li>
+<li><span lang="es">Siempre con las esquinas redondeadas y sobre fondo oscuro, con aire alrededor.</span><span lang="en">Always with rounded corners, on a dark background, with room around it.</span></li>
+<li><span lang="es">El nombre va en may&#250;sculas espaciadas con el degrad&#233;: GAMERSITO.</span><span lang="en">The name is written in spaced capitals with the gradient: GAMERSITO.</span></li>
+</ul>
+<h2><span lang="es">Voz y tono</span><span lang="en">Voice and tone</span></h2>
+<ul>
+<li><span lang="es">Corto y claro: qu&#233; pas&#243;, qu&#233; hacer. Una cosa por vez.</span><span lang="en">Short and clear: what happened, what to do. One thing at a time.</span></li>
+<li><span lang="es">Espa&#241;ol rioplatense, de vos, sin jerga t&#233;cnica; en ingl&#233;s, simple y directo.</span><span lang="en">Rioplatense Spanish using vos, no jargon; in English, plain and direct.</span></li>
+<li><span lang="es">Nunca culpar a la persona. Nada de datos personales, siempre gratis.</span><span lang="en">Never blame the person. No personal data, always free.</span></li>
+</ul>
+<footer class="muted">
+<a href="../">← Gamersito</a> · 
+<span lang="es">Generada desde <code>brand/tokens.json</code>.</span><span lang="en">Generated from <code>brand/tokens.json</code>.</span> © 2026 Endless Code Studio
+</footer>
+</main>
+<script src="../assets/legal.js"></script>
+</body>
+</html>

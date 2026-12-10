@@ -178,6 +178,7 @@ window.GAMERSITO_EN = {
   "fb.error": "It didn't go through. Check your connection and try again.",
   "footer.privacy": "Privacy",
   "footer.terms": "Terms",
+  "footer.brand": "Brand",
   "footer.madeBy": "Made by",
   "footer.feedback": "Leave feedback",
   "faq.q9": "Is there a Mac version?",
