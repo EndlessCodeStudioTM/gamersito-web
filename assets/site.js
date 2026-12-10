@@ -11,9 +11,13 @@
   const placeholders = [...document.querySelectorAll("[data-i-placeholder]")];
   const sources = [...document.querySelectorAll("[data-src-en]")];
   const description = document.querySelector('meta[name="description"]');
+  // Each page has its own title and description keys ("meta.news.title"); the landing uses "meta.title".
+  const page = document.body.dataset.page;
+  const metaTitle = page ? `meta.${page}.title` : "meta.title";
+  const metaDescription = page ? `meta.${page}.description` : "meta.description";
   const spanish = {
-    "meta.title": document.title,
-    "meta.description": description ? description.content : "",
+    [metaTitle]: document.title,
+    [metaDescription]: description ? description.content : "",
     "download.copy": "Copiar",
     "download.copied": "¡Copiado!",
     "download.copyFailed": "Seleccionalo a mano",
@@ -46,8 +50,8 @@
     fillRelease();
     renderChangelog();
     renderRoadmap();
-    document.title = t("meta.title");
-    if (description) description.content = t("meta.description");
+    document.title = t(metaTitle);
+    if (description) description.content = t(metaDescription);
     document.querySelectorAll(".lang button").forEach(button =>
       button.setAttribute("aria-pressed", String(button.dataset.lang === current)));
   }
@@ -195,9 +199,9 @@
     if (panel.classList.contains("open") && !event.target.closest(".menu-panel, .menu-toggle")) setMenu(false);
   });
 
-  // Copy the installer checksum.
+  // Copy the installer checksum (landing only).
   const copy = document.getElementById("copySha");
-  copy.addEventListener("click", async () => {
+  if (copy) copy.addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(document.getElementById("sha").textContent.trim());
       copy.textContent = t("download.copied");
@@ -207,7 +211,8 @@
     setTimeout(() => { copy.textContent = t("download.copy"); }, 2000);
   });
 
-  document.getElementById("year").textContent = new Date().getFullYear();
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 
   // Reveal on scroll, and the download bar on phones: shown once the hero button is gone,
   // hidden again while the download section itself is on screen.
@@ -223,13 +228,15 @@
     }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
     document.querySelectorAll(".reveal").forEach(item => seen.observe(item));
 
-    let heroVisible = true;
-    let downloadVisible = false;
-    const updateDock = () => dock.classList.toggle("show", !heroVisible && !downloadVisible);
-    new IntersectionObserver(([entry]) => { heroVisible = entry.isIntersecting; updateDock(); })
-      .observe(document.getElementById("heroDownload"));
-    new IntersectionObserver(([entry]) => { downloadVisible = entry.isIntersecting; updateDock(); })
-      .observe(document.getElementById("descargar"));
+    const hero = document.getElementById("heroDownload");
+    const download = document.getElementById("descargar");
+    if (dock && hero && download) {
+      let heroVisible = true;
+      let downloadVisible = false;
+      const updateDock = () => dock.classList.toggle("show", !heroVisible && !downloadVisible);
+      new IntersectionObserver(([entry]) => { heroVisible = entry.isIntersecting; updateDock(); }).observe(hero);
+      new IntersectionObserver(([entry]) => { downloadVisible = entry.isIntersecting; updateDock(); }).observe(download);
+    }
   } else {
     document.querySelectorAll(".reveal").forEach(item => item.classList.add("in"));
   }

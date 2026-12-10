@@ -479,3 +479,20 @@ html:not([data-lang]) article[lang="en"] { display: none; }
 
 /* Long words (paths, names) wrap instead of widening the page on a phone */
 .legal { overflow-wrap: anywhere; min-width: 0; }
+
+/* Pages of their own (What's new, Roadmap, FAQ — GS-035) */
+main.page { min-height: 60vh; }
+main.page > section:first-child { padding-top: 56px; }
+nav.top a[aria-current="page"] { color: var(--text); }
+nav.top .links a[aria-current="page"] { box-shadow: inset 0 -2px 0 var(--teal); }
+.menu-panel a[aria-current="page"] { background: var(--panel-2); }
+
+/* Landing: one short strip linking to those pages */
+.more { padding-top: 0; }
+.more-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-l); }
+.more-card { display: grid; gap: var(--space-s); padding: var(--space-xl); border-radius: var(--radius-card); background: var(--panel); border: 1px solid var(--edge); color: var(--text); text-decoration: none; transition: border-color .2s, background .2s, transform .2s; }
+.more-card b { font-size: 18px; }
+.more-card .more-go { color: var(--teal); font-weight: 700; font-size: 14px; }
+.more-card:hover { transform: translateY(-2px); border-color: rgba(61, 220, 151, .45); background: var(--panel-2); }
+.more-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+@media (max-width: 760px) { .more-links { grid-template-columns: 1fr; } }

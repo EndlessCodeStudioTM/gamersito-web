@@ -2,6 +2,14 @@
 <html lang="es-AR">
 <head>
 <meta charset="utf-8">
+<script>
+  // Old in-page anchors now live on their own pages (GS-035).
+  (function () {
+    var pages = { "#novedades": "novedades/", "#roadmap": "roadmap/", "#preguntas": "faq/", "#faq": "faq/" };
+    var target = pages[location.hash];
+    if (target) location.replace(target + location.search);
+  })();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gamersito — tus juegos, medidos y afinados</title>
 <meta name="description" content="Gamersito registra cada partida sola (FPS, tirones, temperaturas, batería) y te ayuda a dejar cada juego en su punto. Gratis para siempre, sin cuentas y sin recopilar datos personales.">
@@ -60,20 +68,7 @@
 </script>
 <link rel="icon" type="image/png" href="assets/gamersito.png">
 <link rel="apple-touch-icon" href="assets/gamersito.png">
-<link rel="stylesheet" href="assets/site.css?v=202612102130">
-<script type="application/ld+json">
-{ "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es-AR", "mainEntity": [
-    { "@type": "Question", "name": "¿Es gratis de verdad?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Gamersito es gratis y va a seguir siéndolo: sin versión paga, sin publicidad y sin funciones bloqueadas." } },
-    { "@type": "Question", "name": "¿Con qué juegos funciona?", "acceptedAnswer": { "@type": "Answer", "text": "Con los juegos de Windows en general. Los busca entre los que tenés instalados, y si alguno no aparece lo agregás eligiendo su programa (.exe)." } },
-    { "@type": "Question", "name": "¿Sirve con mi equipo?", "acceptedAnswer": { "@type": "Answer", "text": "Funciona con procesadores y gráficas de cualquier marca. Lo que puede variar es cuántos sensores informa cada equipo: algunos muestran más temperaturas o ventiladores que otros." } },
-    { "@type": "Question", "name": "¿Cambia algo de mi PC?", "acceptedAnswer": { "@type": "Answer", "text": "Solo cambia la configuración de un juego cuando vos lo pedís (al aplicar un perfil, importar una configuración u optimizar), y antes guarda una copia para poder deshacer. No toca drivers. A Windows solo le suma lo que vos activás: la tarea que registra las partidas, el inicio automático o el permiso de red del monitor en vivo." } },
-    { "@type": "Question", "name": "¿Por qué pide permiso de administrador?", "acceptedAnswer": { "@type": "Answer", "text": "Para medir los cuadros por segundo de los juegos, el registro de partidas necesita ese permiso. Lo pide una sola vez, cuando lo activás." } },
-    { "@type": "Question", "name": "¿Necesito Claude para usarlo?", "acceptedAnswer": { "@type": "Answer", "text": "No. El análisis y la optimización con IA son opcionales y usan tu propia cuenta de Claude Code. El registro de partidas, el monitor en vivo, los perfiles y todo lo demás funcionan sin IA." } },
-    { "@type": "Question", "name": "¿Dónde quedan mis datos?", "acceptedAnswer": { "@type": "Answer", "text": "En tu PC, en la carpeta Documentos\\Gamersito. Podés mirarlos, copiarlos o borrarlos cuando quieras." } },
-    { "@type": "Question", "name": "¿Hay versión para Mac?", "acceptedAnswer": { "@type": "Answer", "text": "Todavía no, pero está en camino. Por ahora Gamersito funciona en Windows 10 y 11." } },
-    { "@type": "Question", "name": "¿Está en inglés?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. La app y esta página están en español y en inglés." } }
-] }
-</script>
+<link rel="stylesheet" href="assets/site.css?v=202612102300">
 </head>
 <body>
 <a class="skip btn small" href="#main" data-i="nav.skip">Ir al contenido</a>
@@ -109,9 +104,9 @@
       <a href="#como-funciona" data-i="nav.how">Cómo funciona</a>
       <a href="#para-quien" data-i="nav.who">Para quién</a>
       <a href="#privacidad" data-i="nav.privacy">Privacidad</a>
-      <a href="#novedades" data-i="nav.news">Novedades</a>
-      <a href="#roadmap" data-i="nav.roadmap">Roadmap</a>
-      <a href="#preguntas" data-i="nav.faq">Preguntas</a>
+      <a href="novedades/" data-i="nav.news">Novedades</a>
+      <a href="roadmap/" data-i="nav.roadmap">Roadmap</a>
+      <a href="faq/" data-i="nav.faq">Preguntas</a>
     </div>
     <div class="end">
       <div class="lang" role="group" aria-label="Idioma / Language">
@@ -127,9 +122,9 @@
     <a href="#como-funciona" data-i="nav.how">Cómo funciona</a>
     <a href="#para-quien" data-i="nav.who">Para quién</a>
     <a href="#privacidad" data-i="nav.privacy">Privacidad</a>
-    <a href="#novedades" data-i="nav.news">Novedades</a>
-      <a href="#roadmap" data-i="nav.roadmap">Roadmap</a>
-      <a href="#preguntas" data-i="nav.faq">Preguntas</a>
+    <a href="novedades/" data-i="nav.news">Novedades</a>
+      <a href="roadmap/" data-i="nav.roadmap">Roadmap</a>
+      <a href="faq/" data-i="nav.faq">Preguntas</a>
     <a href="#comentarios" data-i="nav.feedback">Comentarios</a>
     <a class="btn primary" href="#descargar" data-i="nav.download">Descargar</a>
   </div>
@@ -376,52 +371,17 @@
   </div>
 </section>
 
-<section id="novedades">
+<section id="mas" class="more">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow" data-i="news.eyebrow">Novedades</span>
-      <h2 data-i="news.title">Siempre <span class="grad">mejorando.</span></h2>
-      <p data-i="news.lead">Cada versión nueva llega sola a la app. Esto es lo que fue cambiando.</p>
+    <div class="more-links reveal">
+      <a class="more-card" href="novedades/"><span class="eyebrow" data-i="more.newsEyebrow">Novedades</span><b data-i="more.newsTitle">QuÃ© cambiÃ³ en cada versiÃ³n</b><span class="more-go" data-i="more.go">Ver â†’</span></a>
+      <a class="more-card" href="roadmap/"><span class="eyebrow" data-i="more.roadEyebrow">Roadmap</span><b data-i="more.roadTitle">Ideas, lo que viene y lo hecho</b><span class="more-go" data-i="more.go">Ver â†’</span></a>
+      <a class="more-card" href="faq/"><span class="eyebrow" data-i="more.faqEyebrow">Preguntas</span><b data-i="more.faqTitle">Lo que nos suelen preguntar</b><span class="more-go" data-i="more.go">Ver â†’</span></a>
     </div>
-    <ol class="timeline reveal" id="changelog"></ol>
   </div>
 </section>
 
-<section id="roadmap">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow" data-i="road.eyebrow">Roadmap</span>
-      <h2 data-i="road.title">Lo que se viene <span class="grad">y lo que ya está.</span></h2>
-      <p data-i="road.lead">Las ideas que vamos juntando, lo que estamos haciendo y lo que ya llegó. Sin fechas: sale cuando está bien hecho.</p>
-    </div>
-    <div class="roadmap reveal">
-      <div class="road-col ideas"><h3><span class="dot" aria-hidden="true"></span><span data-i="road.ideas">Ideas</span></h3><ul id="road-ideas"></ul></div>
-      <div class="road-col progress"><h3><span class="dot" aria-hidden="true"></span><span data-i="road.progress">En camino</span></h3><ul id="road-progress"></ul></div>
-      <div class="road-col done"><h3><span class="dot" aria-hidden="true"></span><span data-i="road.done">Hecho</span></h3><ul id="road-done"></ul></div>
-    </div>
-    <p class="road-cta reveal" data-i="road.cta">¿Se te ocurre algo? <a href="#comentarios">Contanos tu idea</a> y la sumamos a la lista.</p>
-  </div>
-</section>
 
-<section id="preguntas">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow" data-i="faq.eyebrow">Preguntas</span>
-      <h2 data-i="faq.title">Lo que <span class="grad">nos suelen preguntar.</span></h2>
-    </div>
-    <div class="faq">
-      <details class="reveal"><summary data-i="faq.q1">¿Es gratis de verdad?</summary><p data-i="faq.a1">Sí. Gamersito es gratis y va a seguir siéndolo: sin versión paga, sin publicidad y sin funciones bloqueadas.</p></details>
-      <details class="reveal"><summary data-i="faq.q2">¿Con qué juegos funciona?</summary><p data-i="faq.a2">Con los juegos de Windows en general. Los busca entre los que tenés instalados, y si alguno no aparece lo agregás eligiendo su programa (.exe).</p></details>
-      <details class="reveal"><summary data-i="faq.q3">¿Sirve con mi equipo?</summary><p data-i="faq.a3">Funciona con procesadores y gráficas de cualquier marca. Lo que puede variar es cuántos sensores informa cada equipo: algunos muestran más temperaturas o ventiladores que otros.</p></details>
-      <details class="reveal"><summary data-i="faq.q4">¿Cambia algo de mi PC?</summary><p data-i="faq.a4">Solo cambia la configuración de un juego cuando vos lo pedís (al aplicar un perfil, importar una configuración u optimizar), y antes guarda una copia para poder deshacer. No toca drivers. A Windows solo le suma lo que vos activás: la tarea que registra las partidas, el inicio automático o el permiso de red del monitor en vivo.</p></details>
-      <details class="reveal"><summary data-i="faq.q5">¿Por qué pide permiso de administrador?</summary><p data-i="faq.a5">Para medir los cuadros por segundo de los juegos, el registro de partidas necesita ese permiso. Lo pide una sola vez, cuando lo activás.</p></details>
-      <details class="reveal"><summary data-i="faq.q6">¿Necesito Claude para usarlo?</summary><p data-i="faq.a6">No. El análisis y la optimización con IA son opcionales y usan tu propia cuenta de Claude Code. El registro de partidas, el monitor en vivo, los perfiles y todo lo demás funcionan sin IA.</p></details>
-      <details class="reveal"><summary data-i="faq.q7">¿Dónde quedan mis datos?</summary><p data-i="faq.a7">En tu PC, en la carpeta Documentos\Gamersito. Podés mirarlos, copiarlos o borrarlos cuando quieras.</p></details>
-      <details class="reveal"><summary data-i="faq.q9">¿Hay versión para Mac?</summary><p data-i="faq.a9">Todavía no, pero está en camino. Por ahora Gamersito funciona en Windows 10 y 11.</p></details>
-      <details class="reveal"><summary data-i="faq.q8">¿Está en inglés?</summary><p data-i="faq.a8">Sí. La app y esta página están en español y en inglés.</p></details>
-    </div>
-  </div>
-</section>
 <section id="comentarios">
   <div class="wrap">
     <div class="section-head reveal">
@@ -466,9 +426,7 @@
 </div>
 
 <script src="assets/release.js"></script>
-<script src="assets/changelog.js"></script>
-<script src="assets/roadmap.js"></script>
-<script src="assets/i18n-en.js?v=202612102130"></script>
-<script src="assets/site.js?v=202612102130"></script>
+<script src="assets/i18n-en.js?v=202612102300"></script>
+<script src="assets/site.js?v=202612102300"></script>
 </body>
 </html>
