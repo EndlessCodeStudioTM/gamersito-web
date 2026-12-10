@@ -102,7 +102,7 @@ window.GAMERSITO_EN = {
   "simple.k4": "Y · refresh",
 
   "privacy.eyebrow": "Privacy",
-  "privacy.title": "We don't ask for anything. <span class=\"grad\">We know nothing about you.</span>",
+  "privacy.title": "We don't ask for anything. We know nothing about you. <span class=\"grad\">And we don't care to.</span>",
   "privacy.v1k": "DOESN'T ASK FOR",
   "privacy.v1": "Personal information",
   "privacy.v1Text": "No account, no email, no name, no sign-up anywhere. Install it and use it.",
