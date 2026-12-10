@@ -22,6 +22,10 @@ window.GAMERSITO_ROADMAP = {
   "progress": [],
   "done": [
     {
+      "es": "Menú lateral más compacto, con los launchers guardados en un botón.",
+      "en": "A more compact side menu, with launchers tucked behind one button."
+    },
+    {
       "es": "Roadmap público en la web",
       "en": "A public roadmap on the website"
     },
@@ -64,10 +68,6 @@ window.GAMERSITO_ROADMAP = {
     {
       "es": "Medir los FPS en partidas de más de 45 minutos",
       "en": "Measure FPS in sessions longer than 45 minutes"
-    },
-    {
-      "es": "Botones de Claude fáciles de distinguir",
-      "en": "Claude buttons that are easy to tell apart"
     }
   ]
 };
