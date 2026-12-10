@@ -1,0 +1,30 @@
+# Gamersito
+
+> Gamersito is a free Windows app (Windows 10/11, 64-bit) that records every game session on its own — FPS, 1% lows, stutters, temperatures, fans, battery and power — and helps you get each game's settings just right. No accounts, no telemetry, no ads. Made by Endless Code Studio. Available in Spanish (Argentina) and English. Currently a public beta; a macOS version is coming.
+
+## What it does
+- Automatic session recording: detects when a game starts and measures frames (via Intel PresentMon), CPU/GPU load, memory, temperatures, fan speeds and battery/power until it closes. Works with any launcher (Steam, Xbox app, Epic, EA, Ubisoft…) and any CPU/GPU brand.
+- Live monitor: shows FPS, frame time, usage, temperatures and fans of the running game on a phone or another computer on the same home network (off by default, protected by a key). Includes a 3D view of the hardware.
+- Session history and comparison: charts for each session and a verdict on whether a game is already optimized, so you stop tweaking when there's nothing left to gain.
+- Profiles per power mode: different settings on battery, plugged in or with an external GPU, applied automatically when you press Play.
+- Share settings with friends: export a game's settings to a .gamersito file; importing checks it's for the same game and backs up first.
+- Optional AI analysis and optimization with Claude Code (uses the person's own account).
+- Controller-friendly full-screen interface; can open at sign-in like a console launcher.
+- Updates itself: offers new versions in the app, verified by SHA-256.
+
+## Privacy
+- Data stays on the PC (Documents\Gamersito). Nothing is sent except: game names to Steam's public catalogue for cover art (can be disabled), a version check against GitHub Releases, and anonymous feedback only when the person sends it (text, kind, app version, Windows version, language; IP not stored).
+- No accounts, cookies, analytics or tracking.
+
+## Links
+- [Home page (Spanish)](https://endlesscodestudiotm.github.io/gamersito-web/)
+- [Home page (English)](https://endlesscodestudiotm.github.io/gamersito-web/?lang=en)
+- [Download the latest installer](https://github.com/EndlessCodeStudioTM/gamersito-web/releases/latest/download/Gamersito-Setup.exe)
+- [Release notes](https://github.com/EndlessCodeStudioTM/gamersito-web/releases)
+- [Privacy policy](https://endlesscodestudiotm.github.io/gamersito-web/privacidad.html)
+- [Terms of use](https://endlesscodestudiotm.github.io/gamersito-web/terminos.html)
+
+## FAQ
+- Price: free forever, no paid tier.
+- Requirements: Windows 10 or 11, 64-bit. Administrator permission is asked once to record frame rates.
+- Does it change my PC? Only game settings, only when asked, always with a backup. It doesn't touch drivers.

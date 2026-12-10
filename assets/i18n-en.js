@@ -176,6 +176,8 @@ window.GAMERSITO_EN = {
   "fb.short": "Write a little more, please.",
   "fb.busy": "Too many in a row. Try again in a minute.",
   "fb.error": "It didn't go through. Check your connection and try again.",
+  "footer.privacy": "Privacy",
+  "footer.terms": "Terms",
   "footer.madeBy": "Made by",
   "footer.feedback": "Leave feedback",
   "faq.q9": "Is there a Mac version?",

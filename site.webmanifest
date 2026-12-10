@@ -1,0 +1,17 @@
+{
+    "description":  "Your games, measured and tuned. Free, no accounts, no tracking.",
+    "short_name":  "Gamersito",
+    "background_color":  "#0b0e14",
+    "icons":  [
+                  {
+                      "type":  "image/png",
+                      "sizes":  "any",
+                      "src":  "assets/gamersito.png"
+                  }
+              ],
+    "theme_color":  "#0b0e14",
+    "display":  "standalone",
+    "name":  "Gamersito",
+    "scope":  "./",
+    "start_url":  "./"
+}
