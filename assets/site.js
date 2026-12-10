@@ -22,6 +22,7 @@
     "fb.short": "Escribí un poquito más, porfa.",
     "fb.busy": "Muchos seguidos. Probá de nuevo en un minuto.",
     "fb.error": "No salió. Revisá la conexión y probá de nuevo.",
+    "road.empty": "Nada por ahora: lo próximo sale de las ideas.",
   };
   texts.forEach(node => { spanish[node.dataset.i] = node.innerHTML; });
   alts.forEach(node => { spanish[node.dataset.iAlt] = node.alt; });
@@ -44,6 +45,7 @@
     });
     fillRelease();
     renderChangelog();
+    renderRoadmap();
     document.title = t("meta.title");
     if (description) description.content = t("meta.description");
     document.querySelectorAll(".lang button").forEach(button =>
@@ -63,6 +65,29 @@
     document.querySelectorAll("[data-release]").forEach(node => {
       const value = values[node.dataset.release];
       if (value) node.textContent = value;
+    });
+  }
+
+  // Public roadmap from roadmap.js (generated from the specs, GS-032), in the current language.
+  function renderRoadmap() {
+    const roadmap = window.GAMERSITO_ROADMAP;
+    if (!roadmap) return;
+    ["ideas", "progress", "done"].forEach(name => {
+      const list = document.getElementById("road-" + name);
+      if (!list) return;
+      const items = Array.isArray(roadmap[name]) ? roadmap[name] : [];
+      if (items.length === 0) {
+        const empty = document.createElement("li");
+        empty.className = "empty";
+        empty.textContent = t("road.empty");
+        list.replaceChildren(empty);
+        return;
+      }
+      list.replaceChildren(...items.map(item => {
+        const line = document.createElement("li");
+        line.textContent = item[current] || item.es || "";
+        return line;
+      }));
     });
   }
 
