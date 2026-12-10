@@ -77,7 +77,7 @@
 <header class="hero">
   <div class="wrap">
     <div>
-      <span class="badge"><b data-i="hero.badge">BETA PÚBLICA</b> <span data-i="hero.version">Versión 0.46 · gratis para siempre</span></span>
+      <span class="badge"><b data-i="hero.badge">BETA PÚBLICA</b> <span data-i="hero.version">Versión <span data-release="short">0.46</span> · gratis para siempre</span></span>
       <h1 data-i="hero.title">Tus juegos,<br><span class="grad">medidos y afinados.</span></h1>
       <p class="lead" data-i="hero.lead">Gamersito registra cada partida sola —FPS, tirones, temperaturas, batería— y te ayuda a dejar cada juego en su punto. Sin cuentas, sin vueltas y sin pedirte nada a cambio.</p>
       <div class="actions">
@@ -86,7 +86,8 @@
         </a>
         <a class="btn" href="#como-funciona" data-i="hero.how">Ver cómo funciona</a>
       </div>
-      <div class="fine"><span data-i="hero.os">Windows 10 y 11 (64 bits)</span><span>35 MB</span><span data-i="hero.noAccount">Sin crear cuenta</span></div>
+      <div class="fine"><span data-i="hero.os">Windows 10 y 11 (64 bits)</span><span><span data-release="size">35</span> MB</span><span data-i="hero.noAccount">Sin crear cuenta</span></div>
+      <p class="soon"><span class="soon-tag">macOS</span> <span data-i="hero.mac">Versión para Mac: próximamente.</span></p>
     </div>
 
     <div class="stage" aria-hidden="true">
@@ -291,17 +292,18 @@
         <h2 data-i="download.title">Probalo hoy. <span class="grad">Es gratis.</span></h2>
         <p data-i="download.text">Esta es la primera versión pública: anda bien, pero todavía es una beta. Si algo falla o se te ocurre una mejora, nos sirve muchísimo saberlo.</p>
         <a class="btn primary" href="https://github.com/EndlessCodeStudioTM/gamersito-web/releases/latest/download/Gamersito-Setup.exe">
-          <svg aria-hidden="true"><use href="#i-download"/></svg> <span data-i="download.button">Descargar Gamersito 0.46</span>
+          <svg aria-hidden="true"><use href="#i-download"/></svg> <span data-i="download.button">Descargar Gamersito <span data-release="short">0.46</span></span>
         </a>
         <div class="note" data-i="download.note">Windows puede avisar que la app “no se reconoce” porque todavía no está firmada. Tocá <b>Más información → Ejecutar de todas formas</b>. Podés verificar el archivo con el código SHA-256.</div>
       </div>
       <div class="meta">
-        <div class="row"><span data-i="download.version">Versión</span><b data-i="download.versionValue">0.46.0 (beta)</b></div>
+        <div class="row"><span data-i="download.version">Versión</span><b data-i="download.versionValue"><span data-release="version">0.46.0</span> (beta)</b></div>
         <div class="row"><span data-i="download.system">Sistema</span><b data-i="download.systemValue">Windows 10 y 11, 64 bits</b></div>
-        <div class="row"><span data-i="download.size">Tamaño</span><b>35 MB</b></div>
+        <div class="row"><span data-i="download.size">Tamaño</span><b><span data-release="size">35</span> MB</b></div>
+        <div class="row"><span>macOS</span><b class="soon-value" data-i="download.macValue">Próximamente</b></div>
         <div class="row"><span data-i="download.price">Precio</span><b data-i="download.priceValue">Gratis, siempre</b></div>
         <div class="hash">
-          <code id="sha">CA5636495EF69E232F7B9042DB1913FA9A71AB1020C9FD392C35CA8A71BFC5EF</code>
+          <code id="sha" data-release="sha256">CA5636495EF69E232F7B9042DB1913FA9A71AB1020C9FD392C35CA8A71BFC5EF</code>
           <button class="btn small" type="button" id="copySha" data-i="download.copy">Copiar</button>
         </div>
       </div>
@@ -323,6 +325,7 @@
       <details class="reveal"><summary data-i="faq.q5">¿Por qué pide permiso de administrador?</summary><p data-i="faq.a5">Para medir los cuadros por segundo de los juegos, el registro de partidas necesita ese permiso. Lo pide una sola vez, cuando lo activás.</p></details>
       <details class="reveal"><summary data-i="faq.q6">¿Necesito Claude para usarlo?</summary><p data-i="faq.a6">No. El análisis y la optimización con IA son opcionales y usan tu propia cuenta de Claude Code. El registro de partidas, el monitor en vivo, los perfiles y todo lo demás funcionan sin IA.</p></details>
       <details class="reveal"><summary data-i="faq.q7">¿Dónde quedan mis datos?</summary><p data-i="faq.a7">En tu PC, en la carpeta Documentos\Gamersito. Podés mirarlos, copiarlos o borrarlos cuando quieras.</p></details>
+      <details class="reveal"><summary data-i="faq.q9">¿Hay versión para Mac?</summary><p data-i="faq.a9">Todavía no, pero está en camino. Por ahora Gamersito funciona en Windows 10 y 11.</p></details>
       <details class="reveal"><summary data-i="faq.q8">¿Está en inglés?</summary><p data-i="faq.a8">Sí. La app y esta página están en español y en inglés.</p></details>
     </div>
   </div>
@@ -339,12 +342,13 @@
 
 <div class="dock" id="dock" aria-hidden="true">
   <img src="assets/gamersito.png" alt="">
-  <div class="txt"><b>Gamersito 0.46</b><span data-i="dock.text">Gratis · Windows</span></div>
+  <div class="txt"><b>Gamersito <span data-release="short">0.46</span></b><span data-i="dock.text">Gratis · Windows</span></div>
   <a class="btn primary" href="https://github.com/EndlessCodeStudioTM/gamersito-web/releases/latest/download/Gamersito-Setup.exe" tabindex="-1">
     <svg aria-hidden="true"><use href="#i-download"/></svg> <span data-i="dock.button">Descargar</span>
   </a>
 </div>
 
+<script src="assets/release.js"></script>
 <script src="assets/i18n-en.js"></script>
 <script src="assets/site.js"></script>
 </body>

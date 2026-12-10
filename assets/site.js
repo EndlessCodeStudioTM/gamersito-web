@@ -34,10 +34,27 @@
       const src = current === "en" ? node.dataset.srcEn : node.dataset.srcEs;
       if (node.tagName === "SOURCE") node.srcset = src; else node.src = src;
     });
+    fillRelease();
     document.title = t("meta.title");
     if (description) description.content = t("meta.description");
     document.querySelectorAll(".lang button").forEach(button =>
       button.setAttribute("aria-pressed", String(button.dataset.lang === current)));
+  }
+
+  // Version, size and checksum come from release.js, so a new installer only changes that file.
+  function fillRelease() {
+    const release = window.GAMERSITO_RELEASE;
+    if (!release) return;
+    const values = {
+      version: release.version,
+      short: release.version.split(".").slice(0, 2).join("."),
+      size: String(release.sizeMb),
+      sha256: release.sha256,
+    };
+    document.querySelectorAll("[data-release]").forEach(node => {
+      const value = values[node.dataset.release];
+      if (value) node.textContent = value;
+    });
   }
 
   function initialLanguage() {

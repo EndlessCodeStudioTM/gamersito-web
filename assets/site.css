@@ -95,7 +95,7 @@
   .hero p.lead { font-size: clamp(18px, 2vw, 21px); color: var(--muted); margin: 22px 0 0; max-width: 560px; }
   .hero .actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
   .hero .fine { margin-top: 18px; color: var(--dim); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 18px; }
-  .hero .fine span::before { content: "✓ "; color: var(--teal); font-weight: 700; }
+  .hero .fine > span::before { content: "✓ "; color: var(--teal); font-weight: 700; }
 
   /* Hero mock-up of the live view */
   .stage { position: relative; padding: 0 0 70px; }
@@ -374,3 +374,8 @@ nav.top .end { display: flex; align-items: center; gap: 12px; }
   .tiles { grid-template-columns: 1fr 1fr; }
   .tiles .tile:last-child { grid-column: span 2; }
 }
+
+/* Coming soon (macOS) */
+.soon { margin: 14px 0 0; display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14.5px; }
+.soon-tag { padding: 3px 10px; border-radius: 999px; border: 1px dashed rgba(255, 255, 255, .25); font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--text); }
+.soon-value { color: var(--amber); }
