@@ -436,3 +436,6 @@ nav.top .end { display: flex; align-items: center; gap: 12px; }
 html[data-lang="es"] [lang="en"], html[data-lang="en"] [lang="es"] { display: none; }
 html:not([data-lang]) article[lang="en"] { display: none; }
 .legal-page nav.top .wrap { display: flex; justify-content: space-between; align-items: center; }
+
+/* Long words (paths, names) wrap instead of widening the page on a phone */
+.legal { overflow-wrap: anywhere; min-width: 0; }
