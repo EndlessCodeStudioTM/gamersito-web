@@ -8,6 +8,7 @@
   const texts = [...document.querySelectorAll("[data-i]")];
   const alts = [...document.querySelectorAll("[data-i-alt]")];
   const labels = [...document.querySelectorAll("[data-i-label]")];
+  const placeholders = [...document.querySelectorAll("[data-i-placeholder]")];
   const sources = [...document.querySelectorAll("[data-src-en]")];
   const description = document.querySelector('meta[name="description"]');
   const spanish = {
@@ -16,10 +17,16 @@
     "download.copy": "Copiar",
     "download.copied": "¡Copiado!",
     "download.copyFailed": "Seleccionalo a mano",
+    "fb.sending": "Enviando…",
+    "fb.thanks": "¡Gracias! Lo recibimos.",
+    "fb.short": "Escribí un poquito más, porfa.",
+    "fb.busy": "Muchos seguidos. Probá de nuevo en un minuto.",
+    "fb.error": "No salió. Revisá la conexión y probá de nuevo.",
   };
   texts.forEach(node => { spanish[node.dataset.i] = node.innerHTML; });
   alts.forEach(node => { spanish[node.dataset.iAlt] = node.alt; });
   labels.forEach(node => { spanish[node.dataset.iLabel] = node.getAttribute("aria-label"); });
+  placeholders.forEach(node => { spanish[node.dataset.iPlaceholder] = node.placeholder; });
 
   let current = "es";
   const t = key => (current === "en" ? english[key] : undefined) ?? spanish[key] ?? "";
@@ -30,6 +37,7 @@
     texts.forEach(node => { node.innerHTML = t(node.dataset.i); });
     alts.forEach(node => { node.alt = t(node.dataset.iAlt); });
     labels.forEach(node => node.setAttribute("aria-label", t(node.dataset.iLabel)));
+    placeholders.forEach(node => { node.placeholder = t(node.dataset.iPlaceholder); });
     sources.forEach(node => {
       const src = current === "en" ? node.dataset.srcEn : node.dataset.srcEs;
       if (node.tagName === "SOURCE") node.srcset = src; else node.src = src;
@@ -57,6 +65,45 @@
     });
   }
 
+  // Feedback form: posts to the feedback service named in release.js. No account, no tracking.
+  function initFeedback() {
+    const form = document.getElementById("feedback");
+    const status = document.getElementById("fb-status");
+    const endpoint = window.GAMERSITO_RELEASE && window.GAMERSITO_RELEASE.feedbackUrl;
+    if (!form || !status || !endpoint) return;
+    const show = (key, kind) => { status.textContent = t(key); status.className = "feedback-status" + (kind ? " " + kind : ""); };
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      const message = form.message.value.trim();
+      if (message.length < 3) { show("fb.short", "err"); form.message.focus(); return; }
+      const button = form.querySelector("button[type=submit]");
+      button.disabled = true;
+      show("fb.sending");
+      try {
+        const response = await fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            message,
+            kind: form.kind.value,
+            source: "web",
+            appVersion: window.GAMERSITO_RELEASE.version,
+            language: current,
+            website: form.website.value,
+          }),
+        });
+        if (response.ok) { form.reset(); show("fb.thanks", "ok"); }
+        else if (response.status === 429) show("fb.busy", "err");
+        else if (response.status === 400) show("fb.short", "err");
+        else show("fb.error", "err");
+      } catch {
+        show("fb.error", "err");
+      } finally {
+        button.disabled = false;
+      }
+    });
+  }
+
   function initialLanguage() {
     const asked = new URLSearchParams(location.search).get("lang");
     if (asked && asked in LANGS) return asked;
@@ -73,6 +120,7 @@
     try { localStorage.setItem(STORAGE_KEY, current); } catch { /* not remembered, still switched */ }
   }));
   apply(initialLanguage());
+  initFeedback();
 
   // Mobile menu.
   const toggle = document.querySelector(".menu-toggle");

@@ -277,6 +277,7 @@
           <li data-i="privacy.l1"><b>Portadas:</b> busca la imagen de cada juego en el catálogo público de Steam enviando solo el nombre del juego. Se puede apagar.</li>
           <li data-i="privacy.l2"><b>Monitor en vivo:</b> viene apagado. Si lo encendés, funciona solo dentro de la red de tu casa y con una clave.</li>
           <li data-i="privacy.l3"><b>Claude (opcional):</b> solo si lo instalás y tocás “Analizar” u “Optimizar”. Usa tu propia cuenta y envía los datos de ese juego.</li>
+          <li data-i="privacy.l5"><b>Comentarios:</b> solo si escribís uno y tocás Enviar. Se guarda el texto, la versión y el idioma; nada de IP, cuenta ni mail.</li>
           <li data-i="privacy.l4"><b>Esta página:</b> no usa cookies, analíticas ni fuentes externas.</li>
         </ul>
       </div>
@@ -330,11 +331,35 @@
     </div>
   </div>
 </section>
+<section id="comentarios">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-i="fb.eyebrow">Tu opinión</span>
+      <h2 data-i="fb.title">Contanos qué <span class="grad">mejorarías.</span></h2>
+      <p data-i="fb.lead">Sin cuenta y sin mail. Solo se guarda lo que escribís, para mejorar Gamersito.</p>
+    </div>
+    <form class="feedback reveal" id="feedback" novalidate>
+      <div class="kinds" role="radiogroup" aria-label="Tipo" data-i-label="fb.kindLabel">
+        <label><input type="radio" name="kind" value="idea" checked><span data-i="fb.idea">💡 Idea</span></label>
+        <label><input type="radio" name="kind" value="bug"><span data-i="fb.bug">🐞 Algo falla</span></label>
+        <label><input type="radio" name="kind" value="other"><span data-i="fb.other">💬 Otro</span></label>
+      </div>
+      <label class="sr-only" for="fb-message" data-i="fb.messageLabel">Tu comentario</label>
+      <textarea id="fb-message" name="message" rows="5" maxlength="4000" required placeholder="¿Qué te gustó, qué falló o qué te gustaría que haga?" data-i-placeholder="fb.placeholder"></textarea>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="feedback-row">
+        <span class="feedback-status" id="fb-status" role="status" aria-live="polite"></span>
+        <button class="btn primary" type="submit" data-i="fb.send">Enviar</button>
+      </div>
+    </form>
+  </div>
+</section>
 </main>
 
 <footer>
   <div class="wrap">
     <a class="brand" href="#"><img src="assets/gamersito.png" alt="" width="38" height="38"><span class="grad">GAMERSITO</span></a>
+    <p><a href="#comentarios" data-i="footer.feedback">Dejá tu comentario</a></p>
     <p data-i="footer.text">Gratis y sin rastreo. Esta página no usa cookies.<br>Mide los cuadros por segundo con PresentMon, de Intel.</p>
     <p>© <span id="year">2026</span> Gamersito</p>
   </div>

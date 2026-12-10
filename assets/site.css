@@ -379,3 +379,24 @@ nav.top .end { display: flex; align-items: center; gap: 12px; }
 .soon { margin: 14px 0 0; display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 14.5px; }
 .soon-tag { padding: 3px 10px; border-radius: 999px; border: 1px dashed rgba(255, 255, 255, .25); font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--text); }
 .soon-value { color: var(--amber); }
+
+/* Feedback */
+.feedback { max-width: 760px; padding: 26px; border-radius: var(--radius); background: var(--panel); border: 1px solid var(--edge); display: grid; gap: 16px; }
+.feedback .kinds { display: flex; flex-wrap: wrap; gap: 10px; }
+.feedback .kinds label { position: relative; }
+.feedback .kinds input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.feedback .kinds span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--edge); background: var(--panel-2); color: var(--muted); font-weight: 700; font-size: 15px; }
+.feedback .kinds input:checked + span { color: #06231a; background: var(--brand); border-color: transparent; }
+.feedback .kinds input:focus-visible + span { outline: 2px solid var(--green); outline-offset: 3px; }
+.feedback textarea { width: 100%; min-height: 140px; resize: vertical; padding: 16px; border-radius: 16px; border: 1px solid var(--edge); background: rgba(11, 14, 20, .6); color: var(--text); font: inherit; font-size: 16px; line-height: 1.5; }
+.feedback textarea:focus { outline: 2px solid var(--green); outline-offset: 2px; border-color: transparent; }
+.feedback-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.feedback-status { color: var(--muted); font-size: 15px; }
+.feedback-status.ok { color: var(--green); }
+.feedback-status.err { color: var(--amber); }
+.feedback .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 640px) {
+  .feedback { padding: 18px; }
+  .feedback-row .btn { width: 100%; }
+}
