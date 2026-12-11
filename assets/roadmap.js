@@ -19,13 +19,12 @@ window.GAMERSITO_ROADMAP = {
       "en": "Gamersito for Mac"
     }
   ],
-  "progress": [
+  "progress": [],
+  "done": [
     {
       "es": "Si algo falla, Gamersito lo anota y podés mandar el reporte con un toque, viendo antes qué se envía",
       "en": "If something breaks, Gamersito notes it and you can send the report in one tap, seeing first what is sent"
-    }
-  ],
-  "done": [
+    },
     {
       "es": "Menú lateral más compacto, con los launchers guardados en un botón.",
       "en": "A more compact side menu, with launchers tucked behind one button."
@@ -69,10 +68,6 @@ window.GAMERSITO_ROADMAP = {
     {
       "es": "Recuperar las partidas cortadas por un apagado",
       "en": "Recover sessions cut short by a shutdown"
-    },
-    {
-      "es": "Medir los FPS en partidas de más de 45 minutos",
-      "en": "Measure FPS in sessions longer than 45 minutes"
     }
   ]
 };
