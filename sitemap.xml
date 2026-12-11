@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://gamersito.ecstudio.cc/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://gamersito.ecstudio.cc/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://gamersito.ecstudio.cc/novedades/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://gamersito.ecstudio.cc/novedades/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://gamersito.ecstudio.cc/roadmap/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://gamersito.ecstudio.cc/roadmap/"/>
@@ -26,13 +26,13 @@
   </url>
   <url>
     <loc>https://gamersito.ecstudio.cc/faq/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://gamersito.ecstudio.cc/faq/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://gamersito.ecstudio.cc/faq/?lang=en"/>
   </url>  <url><loc>https://gamersito.ecstudio.cc/privacidad.html</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://gamersito.ecstudio.cc/terminos.html</loc><lastmod>2026-12-10</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://gamersito.ecstudio.cc/brand/</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://gamersito.ecstudio.cc/brand/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.2</priority></url>
   <url><loc>https://gamersito.ecstudio.cc/llms.txt</loc><lastmod>2026-12-10</lastmod><changefreq>monthly</changefreq><priority>0.2</priority></url>
 </urlset>
