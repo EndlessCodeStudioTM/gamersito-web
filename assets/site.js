@@ -28,7 +28,7 @@
     "fb.error": "No salió. Revisá la conexión y probá de nuevo.",
     "fb.cooldown": "¡Gracias! Podés mandar otro en {0} s.",
     "fb.wait": "Esperá {0} s",
-    "fb.human": "Verificando que seas una persona… probá en un segundo.",
+    "fb.human": "Verificando que seas una persona…",
     "fb.blocked": "No pudimos verificar que seas una persona. Recargá la página y probá de nuevo.",
     "fb.daily": "Llegaste al máximo de comentarios por hoy. ¡Gracias!",
     "road.empty": "Nada por ahora: lo próximo sale de las ideas.",
@@ -171,6 +171,8 @@
 
     // Human check (Cloudflare Turnstile): loaded only when the person starts writing.
     let widget = null;
+    let tokenWaiters = [];
+    const settleToken = value => { const waiters = tokenWaiters; tokenWaiters = []; waiters.forEach(w => w(value)); };
     const humanCheck = () => {
       if (!settings.turnstileSiteKey || !humanBox || widget !== null) return;
       widget = "loading";
@@ -179,6 +181,8 @@
           sitekey: settings.turnstileSiteKey,
           appearance: "interaction-only",
           language: current === "es" ? "es" : "en",
+          callback: value => settleToken(value),
+          "error-callback": () => settleToken(""),
         });
       };
       const script = document.createElement("script");
@@ -189,35 +193,56 @@
     };
     form.message.addEventListener("focus", humanCheck, { once: true });
     form.addEventListener("pointerdown", humanCheck, { once: true });
-    const token = () => (widget !== null && widget !== "loading" && window.turnstile) ? window.turnstile.getResponse(widget) : "";
+    const ready = () => widget !== null && widget !== "loading" && window.turnstile;
+    const token = () => ready() ? (window.turnstile.getResponse(widget) || "") : "";
+    // Waits for the human check to finish instead of asking the person to click again.
+    const waitForToken = () => {
+      if (!settings.turnstileSiteKey) return Promise.resolve("");
+      humanCheck();
+      const now = token();
+      if (now) return Promise.resolve(now);
+      const timeoutMs = (Number(settings.humanCheckTimeoutSeconds) || 20) * 1000;
+      return new Promise(resolve => {
+        const timer = setTimeout(() => { tokenWaiters = tokenWaiters.filter(w => w !== done); resolve(token()); }, timeoutMs);
+        const done = value => { clearTimeout(timer); resolve(value); };
+        tokenWaiters.push(done);
+      });
+    };
+    const freshToken = () => {
+      if (ready()) window.turnstile.reset(widget);
+      return waitForToken();
+    };
+    const post = (message, humanToken) => fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        message,
+        kind: form.kind.value,
+        source: "web",
+        appVersion: window.GAMERSITO_RELEASE.version,
+        language: current,
+        website: form.website.value,
+        turnstileToken: humanToken,
+      }),
+    });
 
     form.addEventListener("submit", async event => {
       event.preventDefault();
       if (remaining() > 0) { show("fb.cooldown", "err", remaining()); return; }
       const message = form.message.value.trim();
       if (message.length < 3) { show("fb.short", "err"); form.message.focus(); return; }
-      let humanToken = "";
-      if (settings.turnstileSiteKey) {
-        humanCheck();
-        humanToken = token();
-        if (!humanToken) { show("fb.human"); return; }
-      }
       button.disabled = true;
-      show("fb.sending");
+      show(settings.turnstileSiteKey ? "fb.human" : "fb.sending");
       try {
-        const response = await fetch(endpoint, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            message,
-            kind: form.kind.value,
-            source: "web",
-            appVersion: window.GAMERSITO_RELEASE.version,
-            language: current,
-            website: form.website.value,
-            turnstileToken: humanToken,
-          }),
-        });
+        let humanToken = await waitForToken();
+        if (settings.turnstileSiteKey && !humanToken) { show("fb.blocked", "err"); return; }
+        show("fb.sending");
+        let response = await post(message, humanToken);
+        if (response.status === 403 && settings.turnstileSiteKey) {
+          // Tokens are single-use and expire: get a new one and try once more.
+          humanToken = await freshToken();
+          if (humanToken) response = await post(message, humanToken);
+        }
         if (response.ok) {
           form.reset();
           startCooldown();

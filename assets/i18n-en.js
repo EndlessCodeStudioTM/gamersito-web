@@ -200,7 +200,7 @@ window.GAMERSITO_EN = {
   "fb.error": "It didn't go through. Check your connection and try again.",
 "fb.cooldown": "Thanks! You can send another one in {0} s.",
 "fb.wait": "Wait {0} s",
-"fb.human": "Checking you're a person… try again in a second.",
+"fb.human": "Checking you're a person…",
 "fb.blocked": "We couldn't check you're a person. Reload the page and try again.",
 "fb.daily": "That's the most feedback for today. Thanks a lot!",
   "footer.privacy": "Privacy",

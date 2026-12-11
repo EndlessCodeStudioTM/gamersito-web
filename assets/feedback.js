@@ -3,5 +3,6 @@
 window.GAMERSITO_FEEDBACK = {
   turnstileSiteKey: "0x4AAAAAAGrBpc2GuxLhE00X",
   turnstileScript: "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
-  cooldownSeconds: 60
+  cooldownSeconds: 60,
+  humanCheckTimeoutSeconds: 20
 };
