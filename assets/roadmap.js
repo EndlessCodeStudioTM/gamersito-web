@@ -19,7 +19,12 @@ window.GAMERSITO_ROADMAP = {
       "en": "Gamersito for Mac"
     }
   ],
-  "progress": [],
+  "progress": [
+    {
+      "es": "Si algo falla, Gamersito lo anota y podés mandar el reporte con un toque, viendo antes qué se envía",
+      "en": "If something breaks, Gamersito notes it and you can send the report in one tap, seeing first what is sent"
+    }
+  ],
   "done": [
     {
       "es": "Menú lateral más compacto, con los launchers guardados en un botón.",
