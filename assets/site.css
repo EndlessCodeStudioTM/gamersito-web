@@ -103,6 +103,13 @@ nav.top .links a { white-space: nowrap; }
   .btn.primary:hover { box-shadow: 0 14px 40px rgba(76, 195, 138, .5), inset 0 1px 0 rgba(255, 255, 255, .35); }
   .btn.small { padding: 9px 18px; font-size: 14px; }
   .btn svg { width: 20px; height: 20px; }
+  .btn:disabled { cursor: not-allowed; opacity: .6; transform: none; box-shadow: none; }
+  .btn.busy { opacity: .85; }
+  .btn.busy::before {
+    content: ""; width: 16px; height: 16px; border-radius: 50%;
+    border: 2.5px solid currentColor; border-right-color: transparent;
+    animation: spin .7s linear infinite;
+  }
 
   /* Hero */
   .hero { padding: 72px 0 64px; }

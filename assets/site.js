@@ -232,6 +232,8 @@
       const message = form.message.value.trim();
       if (message.length < 3) { show("fb.short", "err"); form.message.focus(); return; }
       button.disabled = true;
+      button.classList.add("busy");
+      button.setAttribute("aria-busy", "true");
       show(settings.turnstileSiteKey ? "fb.human" : "fb.sending");
       try {
         let humanToken = await waitForToken();
@@ -258,6 +260,8 @@
         show("fb.error", "err");
       } finally {
         if (widget !== null && widget !== "loading" && window.turnstile) window.turnstile.reset(widget);
+        button.classList.remove("busy");
+        button.removeAttribute("aria-busy");
         tick();
       }
     });
