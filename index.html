@@ -68,7 +68,7 @@
 </script>
 <link rel="icon" type="image/png" href="assets/gamersito.png">
 <link rel="apple-touch-icon" href="assets/gamersito.png">
-<link rel="stylesheet" href="assets/site.css?v=202612102300">
+<link rel="stylesheet" href="assets/site.css?v=202612111200">
 </head>
 <body>
 <a class="skip btn small" href="#main" data-i="nav.skip">Ir al contenido</a>
@@ -335,7 +335,7 @@
           <li data-i="privacy.l1"><b>Portadas:</b> busca la imagen de cada juego en el catálogo público de Steam enviando solo el nombre del juego. Se puede apagar.</li>
           <li data-i="privacy.l2"><b>Monitor en vivo:</b> viene apagado. Si lo encendés, funciona solo dentro de la red de tu casa y con una clave.</li>
           <li data-i="privacy.l3"><b>Claude (opcional):</b> solo si lo instalás y tocás “Analizar” u “Optimizar”. Usa tu propia cuenta y envía los datos de ese juego.</li>
-          <li data-i="privacy.l5"><b>Comentarios:</b> solo si escribís uno y tocás Enviar. Se guarda el texto, la versión y el idioma; nada de IP, cuenta ni mail.</li>
+          <li data-i="privacy.l5"><b>Comentarios:</b> solo si escribís uno y tocás Enviar. Se guarda el texto, la versión y el idioma; nada de IP, cuenta ni mail. Un chequeo de Cloudflare (Turnstile) confirma que sos una persona.</li>
           <li data-i="privacy.l6"><b>Actualizaciones:</b> cada tanto le pregunta a GitHub si hay una versión nueva, sin mandar ningún dato tuyo. Si la hay, te avisa y vos decidís.</li>
           <li data-i="privacy.l4"><b>Esta página:</b> no usa cookies, analíticas ni fuentes externas.</li>
         </ul>
@@ -397,6 +397,7 @@
       </div>
       <label class="sr-only" for="fb-message" data-i="fb.messageLabel">Tu comentario</label>
       <textarea id="fb-message" name="message" rows="5" maxlength="4000" required placeholder="¿Qué te gustó, qué falló o qué te gustaría que haga?" data-i-placeholder="fb.placeholder"></textarea>
+      <div class="fb-human" id="fb-human"></div>
       <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="feedback-row">
         <span class="feedback-status" id="fb-status" role="status" aria-live="polite"></span>
@@ -426,7 +427,8 @@
 </div>
 
 <script src="assets/release.js"></script>
-<script src="assets/i18n-en.js?v=202612102300"></script>
-<script src="assets/site.js?v=202612102300"></script>
+<script src="assets/feedback.js?v=202612111200"></script>
+<script src="assets/i18n-en.js?v=202612111200"></script>
+<script src="assets/site.js?v=202612111200"></script>
 </body>
 </html>

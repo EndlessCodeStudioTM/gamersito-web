@@ -416,6 +416,8 @@ nav.top .end { display: flex; align-items: center; gap: 12px; }
 .feedback-status.ok { color: var(--green); }
 .feedback-status.err { color: var(--amber); }
 .feedback .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.feedback .fb-human:empty { display: none; }
+.feedback .fb-human { margin-top: 10px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 640px) {
   .feedback { padding: 18px; }

@@ -26,6 +26,11 @@
     "fb.short": "Escribí un poquito más, porfa.",
     "fb.busy": "Muchos seguidos. Probá de nuevo en un minuto.",
     "fb.error": "No salió. Revisá la conexión y probá de nuevo.",
+    "fb.cooldown": "¡Gracias! Podés mandar otro en {0} s.",
+    "fb.wait": "Esperá {0} s",
+    "fb.human": "Verificando que seas una persona… probá en un segundo.",
+    "fb.blocked": "No pudimos verificar que seas una persona. Recargá la página y probá de nuevo.",
+    "fb.daily": "Llegaste al máximo de comentarios por hoy. ¡Gracias!",
     "road.empty": "Nada por ahora: lo próximo sale de las ideas.",
   };
   texts.forEach(node => { spanish[node.dataset.i] = node.innerHTML; });
@@ -129,17 +134,74 @@
   }
 
   // Feedback form: posts to the feedback service named in release.js. No account, no tracking.
+  // Settings (human check key, cooldown) come from feedback.js.
   function initFeedback() {
     const form = document.getElementById("feedback");
     const status = document.getElementById("fb-status");
     const endpoint = window.GAMERSITO_RELEASE && window.GAMERSITO_RELEASE.feedbackUrl;
     if (!form || !status || !endpoint) return;
-    const show = (key, kind) => { status.textContent = t(key); status.className = "feedback-status" + (kind ? " " + kind : ""); };
+    const settings = window.GAMERSITO_FEEDBACK || {};
+    const cooldownMs = (Number(settings.cooldownSeconds) || 0) * 1000;
+    const button = form.querySelector("button[type=submit]");
+    const humanBox = document.getElementById("fb-human");
+    const COOLDOWN_KEY = "gamersito.feedbackSentAt";
+    const show = (key, kind, value) => {
+      status.textContent = t(key).replace("{0}", value ?? "");
+      status.className = "feedback-status" + (kind ? " " + kind : "");
+    };
+
+    // Cooldown: after a send, the button waits before allowing another one (remembered across reloads).
+    let timer = null;
+    const sentAt = () => { try { return Number(localStorage.getItem(COOLDOWN_KEY)) || 0; } catch { return 0; } };
+    const remaining = () => Math.max(0, Math.ceil((sentAt() + cooldownMs - Date.now()) / 1000));
+    const tick = () => {
+      const left = remaining();
+      button.disabled = left > 0;
+      button.textContent = left > 0 ? t("fb.wait").replace("{0}", left) : t("fb.send");
+      if (left <= 0 && timer) { clearInterval(timer); timer = null; }
+    };
+    const startCooldown = () => {
+      if (!cooldownMs) return;
+      try { localStorage.setItem(COOLDOWN_KEY, String(Date.now())); } catch { /* cooldown lasts this visit only */ }
+      if (!timer) timer = setInterval(tick, 1000);
+      tick();
+    };
+    if (remaining() > 0) { timer = setInterval(tick, 1000); tick(); }
+    document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", tick));
+
+    // Human check (Cloudflare Turnstile): loaded only when the person starts writing.
+    let widget = null;
+    const humanCheck = () => {
+      if (!settings.turnstileSiteKey || !humanBox || widget !== null) return;
+      widget = "loading";
+      window.gamersitoTurnstileReady = () => {
+        widget = window.turnstile.render(humanBox, {
+          sitekey: settings.turnstileSiteKey,
+          appearance: "interaction-only",
+          language: current === "es" ? "es" : "en",
+        });
+      };
+      const script = document.createElement("script");
+      script.src = settings.turnstileScript + "&onload=gamersitoTurnstileReady";
+      script.async = true;
+      script.onerror = () => { widget = null; };
+      document.head.appendChild(script);
+    };
+    form.message.addEventListener("focus", humanCheck, { once: true });
+    form.addEventListener("pointerdown", humanCheck, { once: true });
+    const token = () => (widget !== null && widget !== "loading" && window.turnstile) ? window.turnstile.getResponse(widget) : "";
+
     form.addEventListener("submit", async event => {
       event.preventDefault();
+      if (remaining() > 0) { show("fb.cooldown", "err", remaining()); return; }
       const message = form.message.value.trim();
       if (message.length < 3) { show("fb.short", "err"); form.message.focus(); return; }
-      const button = form.querySelector("button[type=submit]");
+      let humanToken = "";
+      if (settings.turnstileSiteKey) {
+        humanCheck();
+        humanToken = token();
+        if (!humanToken) { show("fb.human"); return; }
+      }
       button.disabled = true;
       show("fb.sending");
       try {
@@ -153,20 +215,28 @@
             appVersion: window.GAMERSITO_RELEASE.version,
             language: current,
             website: form.website.value,
+            turnstileToken: humanToken,
           }),
         });
-        if (response.ok) { form.reset(); show("fb.thanks", "ok"); }
-        else if (response.status === 429) show("fb.busy", "err");
+        if (response.ok) {
+          form.reset();
+          startCooldown();
+          show("fb.cooldown", "ok", remaining());
+          return;
+        }
+        const body = await response.json().catch(() => ({}));
+        if (response.status === 429) show(body.error === "daily_limit" ? "fb.daily" : "fb.busy", "err");
+        else if (response.status === 403) show("fb.blocked", "err");
         else if (response.status === 400) show("fb.short", "err");
         else show("fb.error", "err");
       } catch {
         show("fb.error", "err");
       } finally {
-        button.disabled = false;
+        if (widget !== null && widget !== "loading" && window.turnstile) window.turnstile.reset(widget);
+        tick();
       }
     });
   }
-
   function initialLanguage() {
     const asked = new URLSearchParams(location.search).get("lang");
     if (asked && asked in LANGS) return asked;
