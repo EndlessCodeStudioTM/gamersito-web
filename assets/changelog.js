@@ -2,6 +2,18 @@
 // (the release script refuses to publish a version without one).
 window.GAMERSITO_CHANGELOG = [
   {
+    version: "0.52.0",
+    date: "2026-12-11",
+    es: [
+      "Los comentarios quedan protegidos contra spam: una espera corta entre envío y envío y un chequeo de que sos una persona.",
+      "La app te avisa si el servicio de comentarios llegó a su tope del día.",
+    ],
+    en: [
+      "Feedback is now protected against spam: a short wait between sends and a quick check that you're a person.",
+      "The app tells you when the feedback service has hit its daily limit.",
+    ],
+  },
+  {
     version: "0.51.1",
     date: "2026-12-10",
     es: [
