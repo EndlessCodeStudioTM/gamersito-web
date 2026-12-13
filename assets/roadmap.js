@@ -19,13 +19,12 @@ window.GAMERSITO_ROADMAP = {
       "en": "Gamersito for Mac"
     }
   ],
-  "progress": [
+  "progress": [],
+  "done": [
     {
       "es": "En vivo: pestaña aparte con tu equipo y su configuración, y revisión con Claude desde el celu",
       "en": "Live: a separate tab for your device and its settings, with the Claude review from your phone"
-    }
-  ],
-  "done": [
+    },
     {
       "es": "Claude también revisa la configuración del equipo y te dice qué cambiar y cómo",
       "en": "Claude also reviews your device settings and tells you what to change and how"
@@ -69,10 +68,6 @@ window.GAMERSITO_ROADMAP = {
     {
       "es": "Diseño renovado, pensado para jugar con joystick",
       "en": "A refreshed design made for playing with a gamepad"
-    },
-    {
-      "es": "Buscar actualizaciones a mano y elegir si se buscan solas",
-      "en": "Check for updates by hand and choose whether it checks on its own"
     }
   ]
 };
