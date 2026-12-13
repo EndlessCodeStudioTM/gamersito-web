@@ -21,15 +21,15 @@ window.GAMERSITO_ROADMAP = {
   ],
   "progress": [
     {
-      "es": "Mide cuánta memoria de video usa cada juego y te dice cuánta reservar en consolas y laptops con gráficos integrados",
-      "en": "Measures how much video memory each game uses and suggests how much to reserve on integrated graphics"
-    },
-    {
       "es": "Deshacer un cambio de Claude cuando quieras y marcarlo como \\",
       "en": "Undo a Claude change any time and flag it as \\"
     }
   ],
   "done": [
+    {
+      "es": "Mide cuánta memoria de video usa cada juego y te dice cuánta reservar en consolas y laptops con gráficos integrados",
+      "en": "Measures how much video memory each game uses and suggests how much to reserve on integrated graphics"
+    },
     {
       "es": "En vivo: pestaña aparte con tu equipo y su configuración, y revisión con Claude desde el celu",
       "en": "Live: a separate tab for your device and its settings, with the Claude review from your phone"
@@ -73,10 +73,6 @@ window.GAMERSITO_ROADMAP = {
     {
       "es": "Guía de marca pública, como kit de prensa",
       "en": "A public brand guide, as a press kit"
-    },
-    {
-      "es": "Diseño renovado, pensado para jugar con joystick",
-      "en": "A refreshed design made for playing with a gamepad"
     }
   ]
 };
