@@ -21,11 +21,19 @@ window.GAMERSITO_ROADMAP = {
   ],
   "progress": [
     {
-      "es": "Optimizar con Claude paso a paso: detecta tu equipo, crea el perfil si falta, y vos aplicás o descartás",
-      "en": "Optimize with Claude step by step: it detects your setup, creates the profile if missing, and you apply or discard"
+      "es": "Cada optimización y perfil guarda cómo estaba configurado el equipo en ese momento",
+      "en": "Every optimization and profile keeps a record of how the PC was set up at that moment"
     }
   ],
   "done": [
+    {
+      "es": "En vivo: ver desde el celu las especificaciones del equipo y cómo está configurado",
+      "en": "Live: see your PC specs and current device settings from your phone"
+    },
+    {
+      "es": "Optimizar con Claude paso a paso: detecta tu equipo, crea el perfil si falta, y vos aplicás o descartás",
+      "en": "Optimize with Claude step by step: it detects your setup, creates the profile if missing, and you apply or discard"
+    },
     {
       "es": "Si algo falla, Gamersito lo anota y podés mandar el reporte con un toque, viendo antes qué se envía",
       "en": "If something breaks, Gamersito notes it and you can send the report in one tap, seeing first what is sent"
@@ -65,14 +73,6 @@ window.GAMERSITO_ROADMAP = {
     {
       "es": "Aviso de poca memoria más afinado",
       "en": "A better-tuned low-memory warning"
-    },
-    {
-      "es": "Veredicto más preciso cuando el juego tiene un límite de FPS",
-      "en": "A more accurate verdict when a game has an FPS cap"
-    },
-    {
-      "es": "Recuperar las partidas cortadas por un apagado",
-      "en": "Recover sessions cut short by a shutdown"
     }
   ]
 };
