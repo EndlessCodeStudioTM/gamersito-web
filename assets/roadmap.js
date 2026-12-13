@@ -19,13 +19,12 @@ window.GAMERSITO_ROADMAP = {
       "en": "Gamersito for Mac"
     }
   ],
-  "progress": [
+  "progress": [],
+  "done": [
     {
       "es": "Cada optimización y perfil guarda cómo estaba configurado el equipo en ese momento",
       "en": "Every optimization and profile keeps a record of how the PC was set up at that moment"
-    }
-  ],
-  "done": [
+    },
     {
       "es": "En vivo: ver desde el celu las especificaciones del equipo y cómo está configurado",
       "en": "Live: see your PC specs and current device settings from your phone"
@@ -69,10 +68,6 @@ window.GAMERSITO_ROADMAP = {
     {
       "es": "Revisar el registro propio de cada juego al cerrarlo",
       "en": "Check each game's own log when it closes"
-    },
-    {
-      "es": "Aviso de poca memoria más afinado",
-      "en": "A better-tuned low-memory warning"
     }
   ]
 };
