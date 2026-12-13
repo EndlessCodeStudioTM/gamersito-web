@@ -19,7 +19,12 @@ window.GAMERSITO_ROADMAP = {
       "en": "Gamersito for Mac"
     }
   ],
-  "progress": [],
+  "progress": [
+    {
+      "es": "Deshacer un cambio de Claude cuando quieras y marcarlo como \\",
+      "en": "Undo a Claude change any time and flag it as \\"
+    }
+  ],
   "done": [
     {
       "es": "En vivo: pestaña aparte con tu equipo y su configuración, y revisión con Claude desde el celu",
