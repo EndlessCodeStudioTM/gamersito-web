@@ -21,8 +21,8 @@ window.GAMERSITO_ROADMAP = {
   ],
   "progress": [
     {
-      "es": "Deshacer un cambio de Claude cuando quieras y marcarlo como \\",
-      "en": "Undo a Claude change any time and flag it as \\"
+      "es": "Deshacer un cambio de Claude cuando quieras y marcarlo como «se ve mal» para que no lo repita",
+      "en": "Undo a Claude change any time and flag it as “looks wrong” so it isn't suggested again"
     }
   ],
   "done": [
