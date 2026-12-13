@@ -19,7 +19,12 @@ window.GAMERSITO_ROADMAP = {
       "en": "Gamersito for Mac"
     }
   ],
-  "progress": [],
+  "progress": [
+    {
+      "es": "Claude también revisa la configuración del equipo y te dice qué cambiar y cómo",
+      "en": "Claude also reviews your device settings and tells you what to change and how"
+    }
+  ],
   "done": [
     {
       "es": "Cada optimización y perfil guarda cómo estaba configurado el equipo en ese momento",
