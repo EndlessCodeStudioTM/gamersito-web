@@ -21,6 +21,10 @@ window.GAMERSITO_ROADMAP = {
   ],
   "progress": [
     {
+      "es": "Análisis más inteligente: primero lo que de verdad limita, un cambio por vez",
+      "en": "Smarter analysis: fix what really limits first, one change at a time"
+    },
+    {
       "es": "Deshacer un cambio de Claude cuando quieras y marcarlo como «se ve mal» para que no lo repita",
       "en": "Undo a Claude change any time and flag it as “looks wrong” so it isn't suggested again"
     }
