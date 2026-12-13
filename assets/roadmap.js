@@ -19,7 +19,12 @@ window.GAMERSITO_ROADMAP = {
       "en": "Gamersito for Mac"
     }
   ],
-  "progress": [],
+  "progress": [
+    {
+      "es": "Optimizar con Claude paso a paso: detecta tu equipo, crea el perfil si falta, y vos aplicás o descartás",
+      "en": "Optimize with Claude step by step: it detects your setup, creates the profile if missing, and you apply or discard"
+    }
+  ],
   "done": [
     {
       "es": "Si algo falla, Gamersito lo anota y podés mandar el reporte con un toque, viendo antes qué se envía",
