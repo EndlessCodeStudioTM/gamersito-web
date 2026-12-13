@@ -21,6 +21,10 @@ window.GAMERSITO_ROADMAP = {
   ],
   "progress": [
     {
+      "es": "Mide cuánta memoria de video usa cada juego y te dice cuánta reservar en consolas y laptops con gráficos integrados",
+      "en": "Measures how much video memory each game uses and suggests how much to reserve on integrated graphics"
+    },
+    {
       "es": "Deshacer un cambio de Claude cuando quieras y marcarlo como \\",
       "en": "Undo a Claude change any time and flag it as \\"
     }
