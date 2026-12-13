@@ -19,13 +19,12 @@ window.GAMERSITO_ROADMAP = {
       "en": "Gamersito for Mac"
     }
   ],
-  "progress": [
+  "progress": [],
+  "done": [
     {
       "es": "Claude también revisa la configuración del equipo y te dice qué cambiar y cómo",
       "en": "Claude also reviews your device settings and tells you what to change and how"
-    }
-  ],
-  "done": [
+    },
     {
       "es": "Cada optimización y perfil guarda cómo estaba configurado el equipo en ese momento",
       "en": "Every optimization and profile keeps a record of how the PC was set up at that moment"
@@ -69,10 +68,6 @@ window.GAMERSITO_ROADMAP = {
     {
       "es": "Buscar actualizaciones a mano y elegir si se buscan solas",
       "en": "Check for updates by hand and choose whether it checks on its own"
-    },
-    {
-      "es": "Revisar el registro propio de cada juego al cerrarlo",
-      "en": "Check each game's own log when it closes"
     }
   ]
 };
